@@ -41,36 +41,16 @@ class KtlTestsAppFixture : public QObject {
     Q_OBJECT
 
 public:
-    QApplication *app;
     KTechlab *ktechlab;
 
 private Q_SLOTS:
     void initTestCase() {
-        int argc = 1;
-        char argv0[] = "tests_app";
-        char *argv[] = { argv0, nullptr };
-
-        app = new QApplication(argc, argv);
-
-        KAboutData aboutData("ktechlab", i18n("KTechLab"), KTECHLAB_VERSION_STRING,
-                    i18n("An IDE for microcontrollers and electronics"),
-                    KAboutLicense::GPL_V2, i18n("(C) 2003-2017, The KTechLab developers"),
-                    "", "https://userbase.kde.org/KTechlab", "ktechlab-devel@kde.org" );
-        KAboutData::setApplicationData(aboutData);
-
-        QCommandLineParser parser;
-        aboutData.setupCommandLine(&parser);
-        parser.process(*app);
-        aboutData.processCommandLine(&parser);
-
         ktechlab = new KTechlab;
 
     }
     void cleanupTestCase() {
         delete ktechlab;
         ktechlab = nullptr;
-        //delete app; // this crashes apparently
-        app = nullptr;
     }
 
     void testDocumentOpen() {

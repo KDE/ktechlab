@@ -25,26 +25,10 @@ endif()
 add_executable(tests_app tests_app.cpp)
 
 target_link_libraries( tests_app
+    PRIVATE
     test_ktechlab
-#     ktlqt3support
-    #core 
-#     gui micro flowparts
-#     mechanics electronics elements components languages drawparts
-#     itemeditor
-#     test_ktechlab
-#     math
-    KF6::ConfigCore
-    KF6::ConfigGui
-    KF6::KIOCore
-    KF6::KIOWidgets
-    KF6::CoreAddons
-    KF6::XmlGui
-    KF6::TextEditor
-
-    Qt6::Widgets
     Qt6::Test
-    Qt6::Core5Compat
 )
-if(GPSim_FOUND)
-    target_link_libraries(tests_app ${GPSim_LIBRARIES})
-endif()
+
+# Needed for CI to find and run the test
+add_test(NAME tests_app COMMAND tests_app)
