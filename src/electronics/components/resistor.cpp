@@ -34,7 +34,7 @@ Resistor::Resistor(ICNDocument *icnDocument, bool newItem, const char *id)
 
     init1PinLeft();
     init1PinRight();
-    m_resistance = createResistance(m_pPNode[0], m_pNNode[0], 1.);
+    m_resistance = createResistance(m_pNNode[0], m_pPNode[0], 1.);
 
     createProperty("resistance", Variant::Type::Double);
     property("resistance")->setCaption(i18n("Resistance"));
@@ -47,6 +47,23 @@ Resistor::Resistor(ICNDocument *icnDocument, bool newItem, const char *id)
 
 Resistor::~Resistor()
 {
+}
+
+QString Resistor::canvasTooltip() const
+{
+    if (!m_resistance)
+        return QStringLiteral("");
+    const double R = m_resistance->resistance();
+    const double V = std::abs(m_resistance->voltage());
+    const double I = std::abs(m_resistance->current());
+    const double P = I * V;
+    return QStringLiteral("%1\nR: %2\nI: %3\nV: %4\nP: %5").arg(
+        name(),
+        formatUnit(R, QStringLiteral("Ω")),
+        formatUnit(I, QStringLiteral("A")),
+        formatUnit(V, QStringLiteral("V")),
+        formatUnit(P, QStringLiteral("W"))
+    );
 }
 
 void Resistor::dataChanged()

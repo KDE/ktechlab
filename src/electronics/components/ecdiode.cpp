@@ -76,6 +76,20 @@ ECDiode::~ECDiode()
 {
 }
 
+QString ECDiode::canvasTooltip() const
+{
+    if (!m_diode)
+        return QStringLiteral("");
+    const double V = m_diode->voltage();
+    const double I = m_diode->m_cnodeI[1];
+    const double P = I * V;
+    return QStringLiteral("%1\nI: %2\nV: %3\nP: %4").arg(
+        name(),
+        formatUnit(I, QStringLiteral("A")),
+        formatUnit(V, QStringLiteral("V")),
+        formatUnit(P, QStringLiteral("W"))
+    );
+}
 void ECDiode::dataChanged()
 {
     DiodeSettings ds;

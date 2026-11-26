@@ -71,7 +71,7 @@ public:
     }
     void update_dc() override;
     void add_initial_dc() override;
-    MOSFETSettings settings() const
+    const MOSFETSettings& settings() const
     {
         return m_mosfetSettings;
     }

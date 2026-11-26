@@ -13,6 +13,7 @@
 #include "cells.h"
 #include "circuitdocument.h"
 #include "cnitem.h"
+#include "component.h"
 #include "connector.h"
 #include "drawpart.h"
 #include "ecnode.h"
@@ -1106,6 +1107,18 @@ CanvasTip::~CanvasTip()
 {
 }
 
+bool CanvasTip::displayStatus(Component *component, const QPoint &pos)
+{
+    if (!component || !updateVI())
+        return false;
+    const QString& tooltip = component->canvasTooltip();
+    if (tooltip.isEmpty())
+        return false;
+    move(pos.x() + 20, pos.y() + 4);
+    setText(tooltip);
+    return true;
+}
+
 void CanvasTip::displayVI(ECNode *node, const QPoint &pos)
 {
     if (!node || !updateVI())
@@ -1148,7 +1161,7 @@ void CanvasTip::displayVI(Connector *connector, const QPoint &pos)
 
 bool CanvasTip::updateVI()
 {
-    CircuitDocument *circuitDocument = dynamic_cast<CircuitDocument *>(p_itemDocument);
+    CircuitDocument *circuitDocument = qobject_cast<CircuitDocument *>(p_itemDocument);
     if (!circuitDocument || !Simulator::self()->isSimulating())
         return false;
 

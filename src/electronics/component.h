@@ -133,6 +133,13 @@ public:
     void initElements(const uint stage);
     void finishedCreation() override;
     /**
+     * Returns information about this component to display in the canvas tooltip.
+     */
+    virtual QString canvasTooltip() const
+    {
+        return QStringLiteral("");
+    }
+    /**
      * If reinherit (and use) the stepNonLogic function, then you must also
      * reinherit this function so that it returns true. Else your component
      * will not get called.

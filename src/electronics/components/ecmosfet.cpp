@@ -166,6 +166,26 @@ ECMOSFET::~ECMOSFET()
 {
 }
 
+QString ECMOSFET::canvasTooltip() const
+{
+    if (!m_pMOSFET || !m_pMOSFET->status())
+        return QStringLiteral("");
+    const double Vd = m_pMOSFET->cnodeVoltage(0);
+    const double Vg = m_pMOSFET->cnodeVoltage(1);
+    const double Vs = m_pMOSFET->cnodeVoltage(2);
+    const double Vgs = Vg - Vs;
+    const double Vds = Vd - Vs;
+    const double Ids = m_pMOSFET->m_cnodeI[2];
+    const double beta = m_pMOSFET->settings().beta();
+    return QStringLiteral("%1\nβ: %2\nIds: %3\nVgs: %4\nVds: %5").arg(
+        name(),
+        formatUnit(beta, QStringLiteral("A/V²")),
+        formatUnit(Ids, QStringLiteral("A")),
+        formatUnit(Vgs, QStringLiteral("V")),
+        formatUnit(Vds, QStringLiteral("V"))
+    );
+}
+
 void ECMOSFET::dataChanged()
 {
     bool haveBodyPin = dataBool("bodyPin");

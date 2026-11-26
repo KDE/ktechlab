@@ -22,6 +22,7 @@
 
 class Canvas;
 class CanvasTip;
+class Component;
 class Connector;
 class CMManager;
 class ECNode;
@@ -464,6 +465,7 @@ public:
 
     void displayVI(ECNode *node, const QPoint &pos);
     void displayVI(Connector *connector, const QPoint &pos);
+    bool displayStatus(Component *component, const QPoint &pos);
 
 protected:
     void draw(QPainter &p) override;

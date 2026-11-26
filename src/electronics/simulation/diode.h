@@ -52,6 +52,11 @@ public:
         return m_diodeSettings;
     }
     void setDiodeSettings(const DiodeSettings &settings);
+
+    double voltage() const
+    {
+        return b_status ? p_cnode[0]->v - p_cnode[1]->v: 0.;
+    }
     /**
      * Returns the current flowing through the diode
      */

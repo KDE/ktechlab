@@ -58,6 +58,22 @@ Inductor::~Inductor()
 {
 }
 
+QString Inductor::canvasTooltip() const
+{
+    if (!m_pInductance)
+        return QStringLiteral("");
+    const double L = m_pInductance->inductance();
+    const double V = std::abs(m_pInductance->voltage());
+    const double I = std::abs(m_pInductance->current());
+    const double P = I * V;
+    return QStringLiteral("%1\nL: %2\nI: %3\nV: %4\nP: %5").arg(
+        name(),
+        formatUnit(L, QStringLiteral("H")),
+        formatUnit(I, QStringLiteral("A")),
+        formatUnit(V, QStringLiteral("V")),
+        formatUnit(P, QStringLiteral("W"))
+    );
+}
 void Inductor::dataChanged()
 {
     double inductance = dataDouble("Inductance");

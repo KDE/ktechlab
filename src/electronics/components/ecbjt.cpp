@@ -91,6 +91,33 @@ ECBJT::~ECBJT()
 {
 }
 
+QString ECBJT::canvasTooltip() const
+{
+    if (!m_pBJT || !m_pBJT->status())
+        return QStringLiteral("");
+    const double Vb = m_pBJT->cnodeVoltage(0);
+    const double Vc = m_pBJT->cnodeVoltage(1);
+    const double Ve = m_pBJT->cnodeVoltage(2);
+    const double Vbe = Vb - Ve;
+    const double Vbc = Vb - Vc;
+    const double Vce = Vc - Ve;
+    const double Ic = -m_pBJT->m_cnodeI[1];
+    const double Ib = -m_pBJT->m_cnodeI[0];
+    const double Ie = m_pBJT->m_cnodeI[2];
+    const double beta = Ve < Vb ? m_pBJT->settings().B_F : m_pBJT->settings().B_R;
+    return QStringLiteral("%1\nβ: %2\nIc: %3\nIb: %4\nIe: %5\nVbe: %6\nVbc: %7\nVce: %8").arg(
+        name(),
+        formatUnit(beta, QStringLiteral("A/V²")),
+        formatUnit(Ic, QStringLiteral("A")),
+        formatUnit(Ib, QStringLiteral("A")),
+        formatUnit(Ie, QStringLiteral("A")),
+        formatUnit(Vbe, QStringLiteral("V")),
+        formatUnit(Vbc, QStringLiteral("V")),
+        formatUnit(Vce, QStringLiteral("V"))
+    );
+}
+
+
 void ECBJT::dataChanged()
 {
     BJTSettings s;

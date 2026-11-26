@@ -269,6 +269,13 @@ public:
      * eg 'm' returns 0.001, etc
      */
     static double getMultiplier(const QString &mag);
+    /**
+     * Formats the number in the given unit.
+     */
+    static QString formatUnit(double num, const QString& unit)
+    {
+        return QString::number(num / getMultiplier(num), 'g', 3) + getNumberMag(num) + unit;
+    }
 
     virtual ItemData itemData() const;
     virtual void restoreFromItemData(const ItemData &itemData);

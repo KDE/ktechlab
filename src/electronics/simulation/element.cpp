@@ -162,18 +162,18 @@ bool Element::updateStatus()
     return b_status;
 }
 
-double Element::cbranchCurrent(const uint branch)
+double Element::cbranchCurrent(const uint branch) const
 {
     if (!b_status || branch >= m_numCBranches)
         return 0.;
-    return (*p_cbranch)[branch].i;
+    return p_cbranch[branch]->i;
 }
 
-double Element::cnodeVoltage(const uint node)
+double Element::cnodeVoltage(const uint node) const
 {
     if (!b_status || node >= m_numCNodes)
         return 0.;
-    return (*p_cnode)[node].v;
+    return p_cnode[node]->v;
 }
 
 // END class Element

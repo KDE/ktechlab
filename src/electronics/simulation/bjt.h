@@ -52,7 +52,7 @@ public:
     }
     void update_dc() override;
     void add_initial_dc() override;
-    BJTSettings settings() const
+    const BJTSettings& settings() const
     {
         return m_bjtSettings;
     }

@@ -59,6 +59,25 @@ Capacitor::~Capacitor()
 {
 }
 
+QString Capacitor::canvasTooltip() const
+{
+    if (!m_capacitance)
+        return QStringLiteral("");
+    const double C = m_capacitance->capacitance();
+    const double V = std::abs(m_capacitance->voltage());
+    const double I = std::abs(m_capacitance->current());
+    const double P = I * V;
+    const double Q = V * C;
+    return QStringLiteral("%1\nC: %2\nI: %3\nV: %4\nP: %5\nQ: %6").arg(
+        name(),
+        formatUnit(C, QStringLiteral("F")),
+        formatUnit(I, QStringLiteral("A")),
+        formatUnit(V, QStringLiteral("V")),
+        formatUnit(P, QStringLiteral("W")),
+        formatUnit(Q, QStringLiteral("C"))
+    );
+}
+
 void Capacitor::dataChanged()
 {
     double capacitance = dataDouble("Capacitance");

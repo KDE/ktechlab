@@ -31,13 +31,21 @@ public:
     void setConductance(const double g);
     void setResistance(const double r);
 
-    double resistance()
+    double resistance() const
     {
         return 1 / m_g;
     }
-    double conductance()
+    double conductance() const
     {
         return m_g;
+    }
+    double voltage() const
+    {
+        return b_status ? p_cnode[0]->v - p_cnode[1]->v: 0.;
+    }
+    double current() const
+    {
+        return m_cnodeI[1];
     }
     void add_initial_dc() override;
 protected:

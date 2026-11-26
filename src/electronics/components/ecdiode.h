@@ -26,6 +26,7 @@ public:
     static Item *construct(ItemDocument *itemDocument, bool newItem, const char *id);
     static LibraryItem *libraryItem();
 
+    QString canvasTooltip() const override;
 protected:
     void drawShape(QPainter &p) override;
     void dataChanged() override;

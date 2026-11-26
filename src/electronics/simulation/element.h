@@ -171,9 +171,15 @@ public:
     void elementSetDeleted();
 
     double m_cnodeI[8]; ///< Current flowing into the cnodes from the element
-    double cbranchCurrent(const uint branch);
-    double cnodeVoltage(const uint node);
-
+    double cbranchCurrent(const uint branch) const;
+    double cnodeVoltage(const uint node) const;
+    /**
+     * Returns whether the element has valid circuit node/branch pointers
+     */
+    bool status() const
+    {
+        return b_status;
+    }
 protected:
     /**
      * Update the status, returning b_status

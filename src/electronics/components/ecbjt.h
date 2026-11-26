@@ -30,6 +30,7 @@ public:
     static LibraryItem *libraryItemNPN();
     static LibraryItem *libraryItemPNP();
 
+    QString canvasTooltip() const override;
 protected:
     void dataChanged() override;
     void drawShape(QPainter &p) override;

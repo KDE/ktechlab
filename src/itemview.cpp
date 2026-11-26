@@ -725,6 +725,10 @@ void ItemView::updateStatus()
                 canvasTip->displayVI(ecnode, pos);
                 displayTip = true;
             }
+        } else if (Component *comp = qobject_cast<Component*>(qcanvasItem)) {
+            displayTip = canvasTip->displayStatus(comp, pos);
+            cursor = Qt::OpenHandCursor;
+            statusbar = comp->name();
         } else if (CNItem *item = qobject_cast<CNItem *>(qcanvasItem)) {
             cursor = Qt::OpenHandCursor;
             statusbar = item->name();

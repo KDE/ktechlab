@@ -48,7 +48,14 @@ public:
     {
         return m_inductance;
     }
-
+    double voltage() const
+    {
+        return b_status ? p_cnode[0]->v - p_cnode[1]->v: 0.;
+    }
+    double current() const
+    {
+        return m_cnodeI[1];
+    }
 protected:
     void updateCurrents() override;
 
