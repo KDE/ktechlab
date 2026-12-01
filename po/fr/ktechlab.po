@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: fr\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:29+0000\n"
-"PO-Revision-Date: 2026-11-05 13:56+0100\n"
+"PO-Revision-Date: 2026-11-27 11:17+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Accelerator-Marker: &\n"
 "X-Environment: kde\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Text-Markup: kde4\n"
 
 #, kde-format
@@ -450,12 +450,11 @@ msgstr ""
 
 #. i18n: ectx: label, entry (ScopeBufferSize), group (General)
 #: src/core/ktechlab.kcfg:42
-#, fuzzy, kde-format
-#| msgid "Maximum number of characters shown Oscilloscope probe labels"
+#, kde-format
 msgid "Maximum number of samples to retain for each Oscilloscope probe (in KB)"
 msgstr ""
-"Nombre maximum de caractères affichés dans les étiquettes des sondes de "
-"l'oscilloscope"
+"Nombre maximum d'échantillons à conserver pour chaque sonde d'oscilloscope "
+"(En Ko)"
 
 #. i18n: ectx: label, entry (AnimateWires), group (General)
 #: src/core/ktechlab.kcfg:46
@@ -839,7 +838,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "KTechLab: Internal Error"
-msgstr ""
+msgstr "KTechLab : erreur interne"
 
 #: src/core/main.cpp:31
 #, kde-format
@@ -3330,7 +3329,7 @@ msgstr "Afficher les barres de tension sur les composants électroniques"
 #: src/gui/generaloptionswidget.ui:284
 #, kde-format
 msgid "Scope probe buffer size (in KB)"
-msgstr ""
+msgstr "Taille du tampon pour les sondes d'oscilloscope (En Ko)"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: src/gui/gpasmsettingswidget.ui:32

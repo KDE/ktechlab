@@ -2,31 +2,32 @@
 # This file is distributed under the same license as the PACKAGE package.
 # SPDX-FileCopyrightText: 2017, 2018, 2019, 2020, 2024 Vít Pelčák <vit@pelcak.org>
 # SPDX-FileCopyrightText: 2021, 2023, 2024 Vit Pelcak <vit@pelcak.org>
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:29+0000\n"
-"PO-Revision-Date: 2024-08-15 13:47+0200\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-12-01 00:49+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 24.05.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Vít Pelčák"
+msgstr "Vít Pelčák,Libor Filípek"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "vit@pelcak.org"
+msgstr "vit@pelcak.org,libor.filipek@gmail.com"
 
 #: microbe/main.cpp:47 src/electronics/components/piccomponent.cpp:90
 #: src/flowcodedocument.cpp:172 src/flowcodeview.cpp:40 src/ktechlab.cpp:513
@@ -38,7 +39,7 @@ msgstr "Microbe"
 #: microbe/main.cpp:49
 #, kde-format
 msgid "The Microbe Compiler"
-msgstr ""
+msgstr "Kompilátor Microbe"
 
 #: microbe/main.cpp:51
 #, kde-format
@@ -63,17 +64,17 @@ msgstr "George John"
 #: microbe/main.cpp:56
 #, kde-format
 msgid "Added pic 16f877,16f627 and 16f628"
-msgstr ""
+msgstr "Přidány obrázky 16f877, 16f627 a 16f628"
 
 #: microbe/main.cpp:63
 #, kde-format
 msgid "Show source code lines in assembly output"
-msgstr ""
+msgstr "Zobrazit řádky zdrojového kódu ve výstupu v assembleru"
 
 #: microbe/main.cpp:65
 #, kde-format
 msgid "Do not attempt optimization of generated instructions."
-msgstr ""
+msgstr "Nepokoušet se optimalizovat vygenerované instrukce."
 
 #: microbe/main.cpp:67
 #, kde-format
@@ -93,62 +94,62 @@ msgstr "Nelze otevřít soubor '%1'\n"
 #: microbe/microbe.cpp:223
 #, kde-format
 msgid "Unknown statement"
-msgstr ""
+msgstr "Neznámý výraz"
 
 #: microbe/microbe.cpp:226
 #, kde-format
 msgid "Port '%1' is not supported by target PIC"
-msgstr ""
+msgstr "Cílové PIC nepodporuje port '%1'"
 
 #: microbe/microbe.cpp:229
 #, kde-format
 msgid "Pin identifier was not followed by '='"
-msgstr ""
+msgstr "Za identifikátorem pinu nenásledovalo znaménko '='"
 
 #: microbe/microbe.cpp:232
 #, kde-format
 msgid "Pin state can only be 'high' or 'low'"
-msgstr ""
+msgstr "Stav pinu může být pouze 'high' nebo 'low'"
 
 #: microbe/microbe.cpp:235
 #, kde-format
 msgid "Invalid token '%1'. Port identifier should be followed by '='"
-msgstr ""
+msgstr "Neplatný token '%1'. Za identifikátorem portu by mělo následovat '='"
 
 #: microbe/microbe.cpp:238
 #, kde-format
 msgid "Unexpected statement before '{'"
-msgstr ""
+msgstr "Neočekávaný výraz před znakem '{'"
 
 #: microbe/microbe.cpp:241
 #, kde-format
 msgid "Mismatched brackets in expression '%1'"
-msgstr ""
+msgstr "Nesoulad závorek ve výrazu '%1'"
 
 #: microbe/microbe.cpp:244
 #, kde-format
 msgid "Invalid '=' found in expression"
-msgstr ""
+msgstr "Ve výrazu byl nalezen neplatný znak '='"
 
 #: microbe/microbe.cpp:247
 #, kde-format
 msgid "Reserved keyword '%1' cannot be a variable name."
-msgstr ""
+msgstr "Vyhrazené klíčové slovo '%1' nemůže být názvem proměnné."
 
 #: microbe/microbe.cpp:250
 #, kde-format
 msgid "Nothing between operators"
-msgstr ""
+msgstr "Mezi operátory nic není"
 
 #: microbe/microbe.cpp:253
 #, kde-format
 msgid "Missing operator or space in operand"
-msgstr ""
+msgstr "Chybí operátor nebo mezera v operandu"
 
 #: microbe/microbe.cpp:257
 #, kde-format
 msgid "Unknown variable"
-msgstr "Neznámá proměnná "
+msgstr "Neznámá proměnná"
 
 #: microbe/microbe.cpp:259
 #, kde-format
@@ -168,117 +169,117 @@ msgstr "Dělení nulou"
 #: microbe/microbe.cpp:268
 #, kde-format
 msgid "Number too big"
-msgstr ""
+msgstr "Číslo je příliš velké"
 
 #: microbe/microbe.cpp:271
 #, kde-format
 msgid "Step can only be a constant expression"
-msgstr ""
+msgstr "Krok může být pouze konstantní výraz"
 
 #: microbe/microbe.cpp:274
 #, kde-format
 msgid "Delay must be a positive constant value"
-msgstr ""
+msgstr "Zpoždění musí být kladná konstantní hodnota"
 
 #: microbe/microbe.cpp:277
 #, kde-format
 msgid "'high' or 'low' expected after pin expression '%1'"
-msgstr ""
+msgstr "Po výrazu s pinem '%1' se očekává hodnota 'high' nebo 'low'"
 
 #: microbe/microbe.cpp:280
 #, kde-format
 msgid "Comparison operator in '%1' is not recognized"
-msgstr ""
+msgstr "Srovnávací operátor v '%1' není rozpoznán"
 
 #: microbe/microbe.cpp:283
 #, kde-format
 msgid "Subroutine definition before end of program"
-msgstr ""
+msgstr "Definice podprogramu před koncem programu"
 
 #: microbe/microbe.cpp:286
 #, kde-format
 msgid "Interrupt routine definition before end of program"
-msgstr ""
+msgstr "Definice přerušovací rutiny před koncem programu"
 
 #: microbe/microbe.cpp:289
 #, kde-format
 msgid "Label expected"
-msgstr ""
+msgstr "Očekávaný popisek"
 
 #: microbe/microbe.cpp:292
 #, kde-format
 msgid "Extra tokens at end of line"
-msgstr ""
+msgstr "Další tokeny na konci řádku"
 
 #: microbe/microbe.cpp:295
 #, kde-format
 msgid "Expected '%1'"
-msgstr "Očekáván '%1'"
+msgstr "Očekáváno '%1'"
 
 #: microbe/microbe.cpp:298
 #, kde-format
 msgid "Pin list expected"
-msgstr ""
+msgstr "Očekávaný seznam pinů"
 
 #: microbe/microbe.cpp:301
 #, kde-format
 msgid "Alias already defined"
-msgstr ""
+msgstr "Alias již byl definován"
 
 #: microbe/microbe.cpp:304
 #, kde-format
 msgid "Interrupt type not supported by target PIC"
-msgstr ""
+msgstr "Typ přerušení není podporován cílovým PIC"
 
 #: microbe/microbe.cpp:307
 #, kde-format
 msgid "Interrupt already defined"
-msgstr ""
+msgstr "Přerušení je již definováno"
 
 #: microbe/microbe.cpp:310
 #, kde-format
 msgid "Variable '%1' is read only"
-msgstr ""
+msgstr "Proměnná '%1' je pouze pro čtení"
 
 #: microbe/microbe.cpp:313
 #, kde-format
 msgid "Variable '%1' is write only"
-msgstr ""
+msgstr "Proměnná '%1' je pouze pro zápis"
 
 #: microbe/microbe.cpp:316
 #, kde-format
 msgid "Invalid pin list size"
-msgstr ""
+msgstr "Neplatná velikost seznamu pinů"
 
 #: microbe/microbe.cpp:319
 #, kde-format
 msgid "Variable '%1' is already defined"
-msgstr ""
+msgstr "Proměnná '%1' je již definována"
 
 #: microbe/microbe.cpp:322
 #, kde-format
 msgid "'%1' is not a valid variable name"
-msgstr ""
+msgstr "'%1' není platný název proměnné"
 
 #: microbe/microbe.cpp:325
 #, kde-format
 msgid "Variable expected"
-msgstr ""
+msgstr "Očekávaná proměnná"
 
 #: microbe/microbe.cpp:328
 #, kde-format
 msgid "Name expected"
-msgstr ""
+msgstr "Očekávaný název"
 
 #: microbe/optimizer.cpp:70
 #, kde-format
 msgid "Internal issue: Optimization has not finished in %1 iterations."
-msgstr ""
+msgstr "Vnitřní problém: Optimalizace nebyla dokončena po %1 iteracích."
 
 #: src/circuitview.cpp:35
 #, kde-format
 msgid "Dump linear equations"
-msgstr ""
+msgstr "Vypsat soustavu lineárních rovnic"
 
 #. i18n("0 Degrees"), "", 0, circuitDocument, SLOT(setOrientation0()), ac, "edit_orientation_0" );
 #. ra->setExclusiveGroup("orientation"); // TODO test
@@ -312,19 +313,19 @@ msgstr "270 stupňů"
 #: src/circuitview.cpp:80
 #, kde-format
 msgid "Create Subcircuit"
-msgstr ""
+msgstr "Vytvořit podobvod"
 
 #. i18n("Rotate Clockwise"), "object-rotate-right", "]", circuitDocument, SLOT(rotateClockwise()), ac, "edit_rotate_cw" );
 #: src/circuitview.cpp:87
 #, kde-format
 msgid "Rotate Clockwise"
-msgstr "Rotovat po směru hodin"
+msgstr "Otočit po směru hodin"
 
 #. i18n("Rotate Counter-Clockwise"), "object-rotate-left", "[", circuitDocument, SLOT(rotateCounterClockwise()), ac, "edit_rotate_ccw" );
 #: src/circuitview.cpp:95
 #, kde-format
 msgid "Rotate Counter-Clockwise"
-msgstr "Rotovat proti směru hodin"
+msgstr "Otočit proti směru hodin"
 
 #. i18n("Flip Horizontally"), "", 0, circuitDocument, SLOT(flipHorizontally()), ac, "edit_flip_horizontally" );
 #: src/circuitview.cpp:103
@@ -352,81 +353,93 @@ msgid ""
 "connecting the components with an External Connection, selecting the desired "
 "components and clicking on \"Create Subcircuit\" in the right-click menu."
 msgstr ""
+"Sestavte obvod přetažením součástek z výběrového okna komponent na levé "
+"straně. Propojte součástky přetažením vodiče z jejich konektorů."
+"<br><br>Simulace běží ve výchozím nastavení, lze ji však pozastavit a "
+"obnovit z nabídky Nástroje.<br><br>Chcete-li odstranit vodič, označte jej "
+"pomocí výběrového rámečku a stiskněte klávesu Delete.<br><br>Chcete-li "
+"upravit atributy součástky, vyberte ji (ujistěte se, že nejsou vybrány žádné "
+"součástky jiného typu) a proveďte úpravy na panelu nástrojů. Pokročilejší "
+"vlastnosti lze upravit pomocí editoru položek vpravo.<br><br>Podobvody lze "
+"vytvořit propojením součástek pomocí externího propojení, výběrem "
+"požadovaných součástek a kliknutím na položku Vytvořit podobvod v kontextové "
+"nabídce."
 
 #: src/circuitview.cpp:136
 #, kde-format
 msgid "Simulation Initializing"
-msgstr ""
+msgstr "Inicializace simulace"
 
 #: src/circuitview.cpp:148
 #, kde-format
 msgid "Simulation Running"
-msgstr ""
+msgstr "Spuštění simulace"
 
 #: src/circuitview.cpp:148
 #, kde-format
 msgid "Simulation Paused"
-msgstr ""
+msgstr "Pozastavení simulace"
 
 #. i18n: ectx: label, entry (MaxUndo), group (General)
 #: src/core/ktechlab.kcfg:10
 #, kde-format
 msgid "Maximum number of undo steps"
-msgstr ""
+msgstr "Maximální počet kroků zpět"
 
 #. i18n: ectx: label, entry (RestoreDocumentsOnStartup), group (General)
 #: src/core/ktechlab.kcfg:14
 #, kde-format
 msgid "Restore Documents on Startup"
-msgstr ""
+msgstr "Obnovit dokumenty při spuštění"
 
 #. i18n: ectx: label, entry (RaiseItemSelectors), group (General)
 #: src/core/ktechlab.kcfg:18
 #, kde-format
 msgid "Raise appropriate Item Selector on document creation"
-msgstr ""
+msgstr "Při vytváření dokumentu vyvolat příslušný výběr položek"
 
 #. i18n: ectx: label, entry (RaiseMessagesLog), group (General)
 #: src/core/ktechlab.kcfg:22
 #, kde-format
 msgid "Raise Messages Log on Compiling"
-msgstr ""
+msgstr "Zobrazit záznam chyb při kompilaci"
 
 #. i18n: ectx: label, entry (ShowVoltageBars), group (General)
 #: src/core/ktechlab.kcfg:26
 #, kde-format
 msgid "Show Voltage Bars"
-msgstr ""
+msgstr "Zobrazit lišty napětí"
 
 #. i18n: ectx: label, entry (ShowVoltageColor), group (General)
 #: src/core/ktechlab.kcfg:30
 #, kde-format
 msgid "Show Voltage as Color"
-msgstr ""
+msgstr "Zobrazit napětí jako barvu"
 
 #. i18n: ectx: label, entry (ShowProbeLabels), group (General)
 #: src/core/ktechlab.kcfg:34
 #, kde-format
 msgid "Show probe labels on Oscilloscope"
-msgstr ""
+msgstr "Zobrazit popisky sond na osciloskopu"
 
 #. i18n: ectx: label, entry (ProbeLabelMaxCharacters), group (General)
 #: src/core/ktechlab.kcfg:38
 #, kde-format
 msgid "Maximum number of characters shown Oscilloscope probe labels"
-msgstr ""
+msgstr "Maximální počet znaků zobrazených na popiscích sond osciloskopu"
 
 #. i18n: ectx: label, entry (ScopeBufferSize), group (General)
 #: src/core/ktechlab.kcfg:42
 #, kde-format
 msgid "Maximum number of samples to retain for each Oscilloscope probe (in KB)"
 msgstr ""
+"Maximální počet vzorků, které lze uchovat pro každou sondu osciloskopu (v KB)"
 
 #. i18n: ectx: label, entry (AnimateWires), group (General)
 #: src/core/ktechlab.kcfg:46
 #, kde-format
 msgid "Animate Wires (current or power)"
-msgstr ""
+msgstr "Animovat vodiče (proudové nebo napájecí)"
 
 #. i18n: ectx: label, entry (RefreshRate), group (General)
 #: src/core/ktechlab.kcfg:50
@@ -438,115 +451,115 @@ msgstr "Obnovovací frekvence"
 #: src/core/ktechlab.kcfg:54
 #, kde-format
 msgid "Color of grid lines"
-msgstr ""
+msgstr "Barva čar mřížky"
 
 #. i18n: ectx: label, entry (ShowGrid), group (General)
 #: src/core/ktechlab.kcfg:58
 #, kde-format
 msgid "Whether the grid should be shown."
-msgstr ""
+msgstr "Zda se má mřížka zobrazit."
 
 #. i18n: ectx: label, entry (ReuseSameViewForOutput), group (General)
 #: src/core/ktechlab.kcfg:62
 #, kde-format
 msgid "Whether the same output should be use for generation of code, etc"
-msgstr ""
+msgstr "Zda by se měl stejný výstup použít pro generování kódu atd."
 
 #. i18n: ectx: label, entry (NavigationMode), group (General)
 #: src/core/ktechlab.kcfg:66
 #, kde-format
 msgid "How the canvas is zoomed and panned"
-msgstr ""
+msgstr "Jak se provádí přiblížení a posun plochy"
 
 #. i18n: ectx: label, entry (IndentAsmName), group (AsmFormatter)
 #: src/core/ktechlab.kcfg:77
 #, kde-format
 msgid "Indentation of Instruction Names"
-msgstr ""
+msgstr "Odsazení názvů příkazů"
 
 #. i18n: ectx: label, entry (IndentAsmData), group (AsmFormatter)
 #: src/core/ktechlab.kcfg:81
 #, kde-format
 msgid "Indentation of Instruction Data"
-msgstr ""
+msgstr "Odsazení dat instrukcí"
 
 #. i18n: ectx: label, entry (IndentComment), group (AsmFormatter)
 #: src/core/ktechlab.kcfg:85
 #, kde-format
 msgid "Indentation of Comments"
-msgstr ""
+msgstr "Odsazení komentářů"
 
 #. i18n: ectx: label, entry (IndentEqu), group (AsmFormatter)
 #: src/core/ktechlab.kcfg:89
 #, kde-format
 msgid "Indentation of 'equ'"
-msgstr ""
+msgstr "Odsazení 'equ'"
 
 #. i18n: ectx: label, entry (IndentEquValue), group (AsmFormatter)
 #: src/core/ktechlab.kcfg:93
 #, kde-format
 msgid "Indentation of 'equ' Value"
-msgstr ""
+msgstr "Odsazení hodnoty 'equ'"
 
 #. i18n: ectx: label, entry (AutoFormatMBOutput), group (AsmFormatter)
 #: src/core/ktechlab.kcfg:97
 #, kde-format
 msgid "Automatically format Microbe output"
-msgstr ""
+msgstr "Automatické formátování výstupu Microbe"
 
 #. i18n: ectx: label, entry (LogicSymbolShapes), group (Logic)
 #: src/core/ktechlab.kcfg:104
 #, kde-format
 msgid "Logic Symbol Shapes"
-msgstr ""
+msgstr "Tvary logických symbolů"
 
 #. i18n: ectx: label, entry (LogicRisingTrigger), group (Logic)
 #: src/core/ktechlab.kcfg:112
 #, kde-format
 msgid "Rising Trigger Threshold"
-msgstr ""
+msgstr "Zvyšující se prahová hodnota spouštěče"
 
 #. i18n: ectx: label, entry (LogicFallingTrigger), group (Logic)
 #: src/core/ktechlab.kcfg:116
 #, kde-format
 msgid "Falling Trigger Threshold"
-msgstr ""
+msgstr "Klesající prahová hodnota spouštěče"
 
 #. i18n: ectx: label, entry (LogicOutputHigh), group (Logic)
 #: src/core/ktechlab.kcfg:120
 #, kde-format
 msgid "Logic Output High"
-msgstr ""
+msgstr "Vysoký logický vástup"
 
 #. i18n: ectx: label, entry (LogicOutputHighImpedance), group (Logic)
 #: src/core/ktechlab.kcfg:124
 #, kde-format
 msgid "Logic Output High Impedance"
-msgstr ""
+msgstr "Logický výstup vysoké impedance"
 
 #. i18n: ectx: label, entry (LogicOutputLowImpedance), group (Logic)
 #: src/core/ktechlab.kcfg:128
 #, kde-format
 msgid "Logic Output Low Impedance"
-msgstr ""
+msgstr "Logický výstup nízké impedance"
 
 #. i18n: ectx: label, entry (HexFormat), group (Gpasm)
 #: src/core/ktechlab.kcfg:135
 #, kde-format
 msgid "Hex Format"
-msgstr ""
+msgstr "Hexadecimální formát"
 
 #. i18n: ectx: label, entry (Radix), group (Gpasm)
 #: src/core/ktechlab.kcfg:145
 #, kde-format
 msgid "Radix"
-msgstr ""
+msgstr "Radix"
 
 #. i18n: ectx: label, entry (GpasmWarningLevel), group (Gpasm)
 #: src/core/ktechlab.kcfg:155
 #, kde-format
 msgid "GpasmWarning Level"
-msgstr ""
+msgstr "Úroveň GpasmWarning"
 
 #. i18n: ectx: label, entry (IgnoreCase), group (Gpasm)
 #: src/core/ktechlab.kcfg:164
@@ -558,7 +571,7 @@ msgstr "Nerozlišovat malá/velká"
 #: src/core/ktechlab.kcfg:168
 #, kde-format
 msgid "Dos Formatting"
-msgstr ""
+msgstr "Formátování Dos"
 
 #. i18n: ectx: label, entry (MiscGpasmOptions), group (Gpasm)
 #. i18n: ectx: label, entry (MiscSDCCOptions), group (SDCC)
@@ -571,193 +584,196 @@ msgstr "Ostatní volby"
 #: src/core/ktechlab.kcfg:179
 #, kde-format
 msgid "Do not search in the standard library directory"
-msgstr ""
+msgstr "Nehledat ve standardním adresáři knihovny"
 
 #. i18n: ectx: label, entry (SDCC_nostdinc), group (SDCC)
 #: src/core/ktechlab.kcfg:183
 #, kde-format
 msgid "Do not search in the standard include directory"
-msgstr ""
+msgstr "Nehledejte ve standardním adresáři hlavičkových souborů"
 
 #. i18n: ectx: label, entry (SDCC_less_pedantic), group (SDCC)
 #: src/core/ktechlab.kcfg:187
 #, kde-format
 msgid "Disable pedantic warnings"
-msgstr ""
+msgstr "Vypnout pedantická varování"
 
 #. i18n: ectx: label, entry (SDCC_std_c89), group (SDCC)
 #: src/core/ktechlab.kcfg:191
 #, kde-format
 msgid "Strictly follow the C89 standard"
-msgstr ""
+msgstr "Přísně dodržovat normu C89"
 
 #. i18n: ectx: label, entry (SDCC_std_c99), group (SDCC)
 #: src/core/ktechlab.kcfg:195
 #, kde-format
 msgid "Strictly follow the C99 standard"
-msgstr ""
+msgstr "Přísně dodržovat normu C99"
 
 #. i18n: ectx: label, entry (SDCC_stack_auto), group (SDCC)
 #: src/core/ktechlab.kcfg:200
 #, kde-format
 msgid "Stack automatic variables"
-msgstr ""
+msgstr "Zápis automatických proměnných do zásobníku"
 
 #. i18n: ectx: label, entry (SDCC_int_long_reent), group (SDCC)
 #: src/core/ktechlab.kcfg:204
 #, kde-format
 msgid "Integer libraries have been compiled as reentrant"
-msgstr ""
+msgstr "Knihovny pro práci s celými čísly byly zkompilovány jako reentrantní"
 
 #. i18n: ectx: label, entry (SDCC_float_reent), group (SDCC)
 #: src/core/ktechlab.kcfg:208
 #, kde-format
 msgid "Floating point library has been compiled as reentrant"
 msgstr ""
+"Knihovna s plovoucí desetinnou čárkou byla zkompilována jako reentrantní"
 
 #. i18n: ectx: label, entry (SDCC_fommit_frame_pointer), group (SDCC)
 #: src/core/ktechlab.kcfg:212
 #, kde-format
 msgid "Leave out the frame pointer"
-msgstr ""
+msgstr "Vynechat ukazatel rámce"
 
 #. i18n: ectx: label, entry (SDCC_no_xinit_opt), group (SDCC)
 #: src/core/ktechlab.kcfg:216
 #, kde-format
 msgid "Do not memcpy initialized data from code space to xdata space"
 msgstr ""
+"Nepoužívat memcpy ke kopírování inicializovaných dat z kódového prostoru do "
+"prostoru xdata"
 
 #. i18n: ectx: label, entry (SDCC_all_callee_saves), group (SDCC)
 #: src/core/ktechlab.kcfg:220
 #, kde-format
 msgid "Callee will always save registers used"
-msgstr ""
+msgstr "Volaný vždy uloží použité registry"
 
 #. i18n: ectx: label, entry (SDCC_nooverlay), group (SDCC)
 #: src/core/ktechlab.kcfg:225
 #, kde-format
 msgid "Do not overlay parameters and local variables"
-msgstr ""
+msgstr "Nepřekrývat parametry a lokální proměnné"
 
 #. i18n: ectx: label, entry (SDCC_nogcse), group (SDCC)
 #: src/core/ktechlab.kcfg:229
 #, kde-format
 msgid "Disable the GCSE optimization"
-msgstr ""
+msgstr "Vypnout optimalizaci GCSE"
 
 #. i18n: ectx: label, entry (SDCC_nolabelopt), group (SDCC)
 #: src/core/ktechlab.kcfg:233
 #, kde-format
 msgid "Do not optimize labels"
-msgstr ""
+msgstr "Neoptimalizovat popisky"
 
 #. i18n: ectx: label, entry (SDCC_noinvariant), group (SDCC)
 #: src/core/ktechlab.kcfg:237
 #, kde-format
 msgid "Disable optimization of invariants"
-msgstr ""
+msgstr "Vypnout optimalizaci invariantů"
 
 #. i18n: ectx: label, entry (SDCC_noinduction), group (SDCC)
 #: src/core/ktechlab.kcfg:241
 #, kde-format
 msgid "Disable loop variable induction"
-msgstr ""
+msgstr "Vypnout indukci smyčkové proměnné"
 
 #. i18n: ectx: label, entry (SDCC_no_peep), group (SDCC)
 #: src/core/ktechlab.kcfg:245
 #, kde-format
 msgid "Disable peep-hole optimization"
-msgstr ""
+msgstr "Vypnout optimalizaci průzorem"
 
 #. i18n: ectx: label, entry (SDCC_noloopreverse), group (SDCC)
 #: src/core/ktechlab.kcfg:249
 #, kde-format
 msgid "Do not do loop reversal optimization"
-msgstr ""
+msgstr "Neprovádět optimalizaci obrácení smyčky"
 
 #. i18n: ectx: label, entry (SDCC_opt_code_size), group (SDCC)
 #: src/core/ktechlab.kcfg:253
 #, kde-format
 msgid "Optimize for compact code"
-msgstr ""
+msgstr "Optimalizovat pro kompaktní kód"
 
 #. i18n: ectx: label, entry (SDCC_opt_code_speed), group (SDCC)
 #: src/core/ktechlab.kcfg:257
 #, kde-format
 msgid "Optimize for fast code"
-msgstr ""
+msgstr "Optimalizovat pro rychlý kód"
 
 #. i18n: ectx: label, entry (SDCC_peep_asm), group (SDCC)
 #: src/core/ktechlab.kcfg:261
 #, kde-format
 msgid "Pass inline assembler code through peep hole optimizer"
-msgstr ""
+msgstr "Zpracovat kód v assembleru přímo v kódu pomocí optimalizátoru průzorem"
 
 #. i18n: ectx: label, entry (SDCC_nojtbound), group (SDCC)
 #: src/core/ktechlab.kcfg:265
 #, kde-format
 msgid "Do not generate boundary check for jump tables"
-msgstr ""
+msgstr "Nevytvářet kontrolu hranic pro skokové tabulky"
 
 #. i18n: ectx: label, entry (SDCC_nodefaultlibs), group (SDCC)
 #: src/core/ktechlab.kcfg:270
 #, kde-format
 msgid "Do not use default libraries"
-msgstr ""
+msgstr "Nepoužívat výchozí knihovny"
 
 #. i18n: ectx: label, entry (SDCC_pno_banksel), group (SDCC)
 #: src/core/ktechlab.kcfg:274
 #, kde-format
 msgid "Do not generate BANKSEL directives"
-msgstr ""
+msgstr "Nevytvářet direktivy BANKSEL"
 
 #. i18n: ectx: label, entry (SDCC_pstack_model_large), group (SDCC)
 #: src/core/ktechlab.kcfg:278
 #, kde-format
 msgid "Use large stack model"
-msgstr ""
+msgstr "Použít větší model zásobníku"
 
 #. i18n: ectx: label, entry (SDCC_debug_xtra), group (SDCC)
 #: src/core/ktechlab.kcfg:282
 #, kde-format
 msgid "Show more debug info in assembly output"
-msgstr ""
+msgstr "Zobrazit více ladicích informací ve výstupu v assembleru"
 
 #. i18n: ectx: label, entry (SDCC_denable_peeps), group (SDCC)
 #: src/core/ktechlab.kcfg:286
 #, kde-format
 msgid "Explicit enable of peepholes"
-msgstr ""
+msgstr "Výslovné povolení průzorů"
 
 #. i18n: ectx: label, entry (SDCC_calltree), group (SDCC)
 #: src/core/ktechlab.kcfg:290
 #, kde-format
 msgid "Dump call tree in .calltree file"
-msgstr ""
+msgstr "Vypsat strom volání do souboru .calltree"
 
 #. i18n: ectx: label, entry (SDCC_fstack), group (SDCC)
 #: src/core/ktechlab.kcfg:294
 #, kde-format
 msgid "Enable stack optimizations"
-msgstr ""
+msgstr "Povolit optimalizace zásobníku"
 
 #. i18n: ectx: label, entry (SDCC_optimize_goto), group (SDCC)
 #: src/core/ktechlab.kcfg:298
 #, kde-format
 msgid "Try to use conditional BRA instead of GOTO"
-msgstr ""
+msgstr "Zkuste místo příkazu GOTO použít podmíněný příkaz BRA"
 
 #. i18n: ectx: label, entry (SDCC_optimize_cmp), group (SDCC)
 #: src/core/ktechlab.kcfg:302
 #, kde-format
 msgid "Try to optimize some compares"
-msgstr ""
+msgstr "Zkuste optimalizovat některá porovnání"
 
 #. i18n: ectx: label, entry (SDCC_optimize_df), group (SDCC)
 #: src/core/ktechlab.kcfg:306
 #, kde-format
 msgid "Thorough data flow analysis"
-msgstr ""
+msgstr "Důkladná analýza toku dat"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_SDCC_use_non_free)
 #. i18n: ectx: label, entry (SDCC_use_non_free), group (SDCC)
@@ -765,6 +781,8 @@ msgstr ""
 #, kde-format
 msgid "Search / include non-free licensed libraries and header files"
 msgstr ""
+"Vyhledat / zahrnout knihovny a hlavičkové soubory s licencí, která není "
+"svobodná"
 
 #. i18n: ectx: label, entry (SDCC_install_prefix), group (SDCC)
 #: src/core/ktechlab.kcfg:314
@@ -776,25 +794,28 @@ msgstr "Místo, kde je nainstalován SDCC"
 #: src/core/ktechlab.kcfg:326
 #, kde-format
 msgid "The application to use to program the PIC."
-msgstr ""
+msgstr "Aplikace určená k programování PIC."
 
 #. i18n: ectx: label, entry (PicProgrammerPort), group (PicProgramming)
 #: src/core/ktechlab.kcfg:330
 #, kde-format
 msgid "The device (serial, parallel, etc...) used to program the PIC."
 msgstr ""
+"Zařízení (sériové, paralelní atd.), které se používá k programování PIC."
 
 #. i18n: ectx: label, entry (gplink_link_shared), group (Gplink)
 #: src/core/ktechlab.kcfg:337
 #, kde-format
 msgid "Check this if SDCC uses shared libs for compiling (newer SDCC does so)"
 msgstr ""
+"Tuto možnost zaškrtněte, pokud SDCC při kompilaci používá sdílené knihovny "
+"(novější verze SDCC je používají)"
 
 #: src/core/ktlassert.cpp:80
 #, kde-format
 msgctxt "@title:window"
 msgid "KTechLab: Internal Error"
-msgstr ""
+msgstr "KTechLab: Interní chyba"
 
 #: src/core/main.cpp:31
 #, kde-format
@@ -804,7 +825,7 @@ msgstr "KTechLab"
 #: src/core/main.cpp:32
 #, kde-format
 msgid "An IDE for microcontrollers and electronics"
-msgstr ""
+msgstr "IDE pro mikrokontroléry a elektroniku"
 
 #: src/core/main.cpp:33
 #, kde-format
@@ -839,12 +860,12 @@ msgstr "Julian Bäume"
 #: src/core/main.cpp:38
 #, kde-format
 msgid "Developer, KDE4 Port, GUI"
-msgstr ""
+msgstr "Vývojář, portování na KDE4, GUI"
 
 #: src/core/main.cpp:39
 #, kde-format
 msgid "Juan De Vincenzo"
-msgstr ""
+msgstr "Juan De Vincenzo"
 
 #: src/core/main.cpp:39
 #, kde-format
@@ -859,7 +880,7 @@ msgstr "Lawrence Shafer"
 #: src/core/main.cpp:40
 #, kde-format
 msgid "Website, wiki and forum"
-msgstr ""
+msgstr "Webové stránky, wiki a fórum"
 
 #: src/core/main.cpp:41
 #, kde-format
@@ -869,12 +890,12 @@ msgstr "Jason Lucas"
 #: src/core/main.cpp:41
 #, kde-format
 msgid "Keeping up the project during lack of developers"
-msgstr ""
+msgstr "Udržování projektu v chodu při nedostatku vývojářů"
 
 #: src/core/main.cpp:42
 #, kde-format
 msgid "Former developer, project founder, former maintainer"
-msgstr ""
+msgstr "Bývalý vývojář, zakladatel projektu, bývalý správce"
 
 #: src/core/main.cpp:43
 #, kde-format
@@ -884,17 +905,17 @@ msgstr "Bývalý vývojář"
 #: src/core/main.cpp:44
 #, kde-format
 msgid "Couriousous"
-msgstr ""
+msgstr "Zvědavý"
 
 #: src/core/main.cpp:44
 #, kde-format
 msgid "JK flip-flop, asynchronous preset/reset in the D flip-flop"
-msgstr ""
+msgstr "JK klopný obvod, asynchronní přednastavení/reset v D klopném obvodu"
 
 #: src/core/main.cpp:45 src/electronics/components/rotoswitch.cpp:41
 #, kde-format
 msgid "Rotary Switch"
-msgstr ""
+msgstr "Otočný přepínač"
 
 #: src/core/main.cpp:45
 #, kde-format
@@ -909,7 +930,7 @@ msgstr "Ali Akcaagac"
 #: src/core/main.cpp:46
 #, kde-format
 msgid "Glib friendliness"
-msgstr ""
+msgstr "Glib přívětivost"
 
 #: src/core/main.cpp:47
 #, kde-format
@@ -919,7 +940,7 @@ msgstr "David Leggett"
 #: src/core/main.cpp:47
 #, kde-format
 msgid "Former website hosting and feedback during early development"
-msgstr ""
+msgstr "Dřívější hosting webových stránek a zpětná vazba v rané fázi vývoje"
 
 #: src/core/main.cpp:56
 #, kde-format
@@ -934,62 +955,62 @@ msgstr "Nelze otevřít '%1'"
 #: src/docmanager.cpp:163
 #, kde-format
 msgid "Untitled (Circuit %1)"
-msgstr ""
+msgstr "Bez názvu (obvod %1)"
 
 #: src/docmanager.cpp:165
 #, kde-format
 msgid "Untitled (Circuit)"
-msgstr ""
+msgstr "Bez názvu (obvod)"
 
 #: src/docmanager.cpp:171
 #, kde-format
 msgid "Untitled (FlowCode %1)"
-msgstr ""
+msgstr "Bez názvu (plovoucí kód %1)"
 
 #: src/docmanager.cpp:173
 #, kde-format
 msgid "Untitled (FlowCode)"
-msgstr ""
+msgstr "Bez názvu (plovoucí kód)"
 
 #: src/docmanager.cpp:179
 #, kde-format
 msgid "Untitled (Mechanics %1)"
-msgstr ""
+msgstr "Bez názvu (mechanika %1)"
 
 #: src/docmanager.cpp:181
 #, kde-format
 msgid "Untitled (Mechanics)"
-msgstr ""
+msgstr "Bez názvu (mechanika)"
 
 #: src/docmanager.cpp:187
 #, kde-format
 msgid "Untitled (%1)"
-msgstr "Nepojmenovaný (%1)"
+msgstr "Bez názvu (%1)"
 
 #: src/docmanager.cpp:189 src/view.cpp:257
 #, kde-format
 msgid "Untitled"
-msgstr "Nepojmenovaný"
+msgstr "Bez názvu"
 
 #: src/docmanager.cpp:411
 #, kde-format
 msgid "Could not open Circuit file \"%1\""
-msgstr ""
+msgstr "Nelze otevřít soubor obvodu \"%1\""
 
 #: src/docmanager.cpp:426
 #, kde-format
 msgid "Could not open FlowCode file \"%1\""
-msgstr ""
+msgstr "Nelze otevřít soubor plovoucího kódu \"%1\""
 
 #: src/docmanager.cpp:441
 #, kde-format
 msgid "Could not open Mechanics file \"%1\""
-msgstr ""
+msgstr "Nelze otevřít soubor mechaniky \"%1\""
 
 #: src/docmanager.cpp:459
 #, kde-format
 msgid "Could not open text file \"%1\""
-msgstr ""
+msgstr "Nelze otevřít textový soubor \"%1\""
 
 #: src/document.cpp:102
 #, kde-format
@@ -1062,7 +1083,7 @@ msgstr "Styl čáry"
 #: src/drawparts/dpline.cpp:54
 #, kde-format
 msgid "Cap Style"
-msgstr ""
+msgstr "Styl čepičky"
 
 #: src/drawparts/dpline.cpp:142 src/drawparts/dpline.cpp:148
 #: src/itemview.cpp:127
@@ -1073,12 +1094,12 @@ msgstr "Šipka"
 #: src/drawparts/dpline.cpp:158
 #, kde-format
 msgid "Head angle"
-msgstr ""
+msgstr "Úhel hlavy"
 
 #: src/drawparts/dptext.cpp:36
 #, kde-format
 msgid "Canvas Text"
-msgstr ""
+msgstr "Text plochy"
 
 #: src/drawparts/dptext.cpp:43 src/drawparts/dptext.cpp:46 src/itemview.cpp:125
 #, kde-format
@@ -1183,12 +1204,12 @@ msgstr "Obvod"
 #: src/electronics/circuitdocument.cpp:701
 #, kde-format
 msgid "No components were found in the selection."
-msgstr ""
+msgstr "Ve výběru nebyly nalezeny žádné komponenty."
 
 #: src/electronics/circuitdocument.cpp:708
 #, kde-format
 msgid "No External Connection components were found in the selection."
-msgstr ""
+msgstr "Ve výběru nebyly nalezeny žádné komponenty externího připojení."
 
 #: src/electronics/components/addac.cpp:33
 #: src/electronics/components/addac.cpp:38
@@ -1208,27 +1229,27 @@ msgstr ""
 #: src/electronics/components/ram.cpp:31
 #, kde-format
 msgid "Integrated Circuits"
-msgstr ""
+msgstr "Integrované obvody"
 
 #: src/electronics/components/addac.cpp:33
 #, kde-format
 msgid "Analog-Digital"
-msgstr ""
+msgstr "Analogově-digitální"
 
 #: src/electronics/components/addac.cpp:38
 #, kde-format
 msgid "Digital-Analog"
-msgstr ""
+msgstr "Digitálně-analogový"
 
 #: src/electronics/components/addac.cpp:49
 #, kde-format
 msgid "Number Bits"
-msgstr ""
+msgstr "Číselné bity"
 
 #: src/electronics/components/addac.cpp:55
 #, kde-format
 msgid "Input Range"
-msgstr ""
+msgstr "Rozsah vstupu"
 
 #: src/electronics/components/addac.cpp:78
 #, kde-format
@@ -1244,7 +1265,7 @@ msgstr "DAC"
 #: src/electronics/components/bidirled.cpp:35
 #, kde-format
 msgid "Bidirectional LED"
-msgstr ""
+msgstr "Obousměrná LED"
 
 #: src/electronics/components/bidirled.cpp:29
 #: src/electronics/components/ecsevensegment.cpp:30
@@ -1276,14 +1297,14 @@ msgstr "Barva 2"
 #: src/electronics/components/binarycounter.cpp:52
 #, kde-format
 msgid "Binary Counter"
-msgstr ""
+msgstr "Binární čítač"
 
 #: src/electronics/components/binarycounter.cpp:67
 #: src/electronics/components/flipflop.cpp:27
 #: src/electronics/components/flipflop.cpp:237
 #, kde-format
 msgid "Trigger Edge"
-msgstr ""
+msgstr "Spouštěcí hrana"
 
 #: src/electronics/components/binarycounter.cpp:69
 #: src/electronics/components/flipflop.cpp:29
@@ -1302,7 +1323,7 @@ msgstr "Klesající"
 #: src/electronics/components/binarycounter.cpp:75
 #, kde-format
 msgid "Bit Count"
-msgstr ""
+msgstr "Počet bitů"
 
 #: src/electronics/components/bussplitter.cpp:26
 #, kde-format
@@ -1315,12 +1336,12 @@ msgstr "Sběrnice"
 #: src/electronics/components/serialportcomponent.cpp:44
 #, kde-format
 msgid "Connections"
-msgstr "Spojení"
+msgstr "Připojení"
 
 #: src/electronics/components/bussplitter.cpp:34
 #, kde-format
 msgid "Bus Splitter"
-msgstr ""
+msgstr "Rozbočovač sběrnice"
 
 #: src/electronics/components/bussplitter.cpp:41
 #, kde-format
@@ -1361,13 +1382,13 @@ msgstr "Metoda"
 #: src/electronics/components/inductor.cpp:49
 #, kde-format
 msgid "Euler"
-msgstr ""
+msgstr "Euler"
 
 #: src/electronics/components/capacitor.cpp:51
 #: src/electronics/components/inductor.cpp:50
 #, kde-format
 msgid "Trapezoidal"
-msgstr ""
+msgstr "Trapézový"
 
 #: src/electronics/components/demultiplexer.cpp:27
 #: src/electronics/components/demultiplexer.cpp:38
@@ -1380,7 +1401,7 @@ msgstr "Demultiplexer"
 #: src/electronics/components/ram.cpp:53
 #, kde-format
 msgid "Address Size"
-msgstr ""
+msgstr "Velikost adresy"
 
 #: src/electronics/components/dependentsource.cpp:37
 #, kde-format
@@ -1404,7 +1425,7 @@ msgstr "Zdroje"
 #: src/electronics/components/dependentsource.cpp:129
 #, kde-format
 msgid "CCCS"
-msgstr ""
+msgstr "CCCS"
 
 #: src/electronics/components/dependentsource.cpp:135
 #, kde-format
@@ -1496,7 +1517,7 @@ msgstr "555"
 #: src/electronics/components/ecbcdto7segment.cpp:43
 #, kde-format
 msgid "BCD to 7 Segment"
-msgstr ""
+msgstr "BCD na 7segment"
 
 #: src/electronics/components/ecbcdto7segment.cpp:54
 #, kde-format
@@ -1708,7 +1729,7 @@ msgstr ""
 #: src/flowparts/keypad.cpp:32
 #, kde-format
 msgid "Keypad"
-msgstr ""
+msgstr "Klávesnice"
 
 #: src/electronics/components/eckeypad.cpp:26
 #: src/electronics/components/pushswitch.cpp:30
@@ -1784,7 +1805,7 @@ msgstr ""
 #: src/electronics/components/ecopamp.cpp:26
 #, kde-format
 msgid "Op Amp"
-msgstr ""
+msgstr "Op Amp"
 
 #: src/electronics/components/ecopamp.cpp:32
 #, kde-format
@@ -2055,10 +2076,9 @@ msgstr "Režim"
 
 #: src/electronics/components/meter.cpp:204
 #: src/electronics/components/meter.cpp:263
-#, fuzzy, kde-format
-#| msgid "ADC"
+#, kde-format
 msgid "DC"
-msgstr "ADC"
+msgstr "DC"
 
 #: src/electronics/components/meter.cpp:205
 #: src/electronics/components/meter.cpp:264
@@ -2094,43 +2114,43 @@ msgstr ""
 #: src/electronics/components/multiinputgate.cpp:284
 #, kde-format
 msgid "XOR gate"
-msgstr ""
+msgstr "Hradlo XOR"
 
 #: src/electronics/components/multiinputgate.cpp:336
 #: src/electronics/components/multiinputgate.cpp:342
 #, kde-format
 msgid "OR gate"
-msgstr ""
+msgstr "Hradlo OR"
 
 #: src/electronics/components/multiinputgate.cpp:395
 #, kde-format
 msgid "NOR gate"
-msgstr ""
+msgstr "Hradlo NOR"
 
 #: src/electronics/components/multiinputgate.cpp:401
 #, kde-format
 msgid "NOR Gate"
-msgstr ""
+msgstr "Hradlo NOR"
 
 #: src/electronics/components/multiinputgate.cpp:454
 #, kde-format
 msgid "NAND gate"
-msgstr ""
+msgstr "Hradlo NAND"
 
 #: src/electronics/components/multiinputgate.cpp:460
 #, kde-format
 msgid "NAND Gate"
-msgstr ""
+msgstr "Hradlo NAND"
 
 #: src/electronics/components/multiinputgate.cpp:508
 #, kde-format
 msgid "AND gate"
-msgstr ""
+msgstr "Hradlo AND"
 
 #: src/electronics/components/multiinputgate.cpp:514
 #, kde-format
 msgid "AND Gate"
-msgstr ""
+msgstr "Hradlo AND"
 
 #: src/electronics/components/multiplexer.cpp:32
 #: src/electronics/components/multiplexer.cpp:38
@@ -2329,7 +2349,7 @@ msgstr ""
 #: src/electronics/components/variableresistor.cpp:35
 #, kde-format
 msgid "Resistor"
-msgstr ""
+msgstr "Rezistor"
 
 #: src/electronics/components/resistordip.cpp:26
 #: src/electronics/components/resistordip.cpp:32
@@ -2633,7 +2653,7 @@ msgstr ""
 #: src/flowparts/sub.cpp:35
 #, kde-format
 msgid "Subroutine"
-msgstr ""
+msgstr "Podprogram"
 
 #: src/flowparts/callsub.cpp:48
 #, kde-format
@@ -2675,7 +2695,7 @@ msgstr ""
 #: src/flowparts/embed.cpp:26 src/flowparts/embed.cpp:32
 #, kde-format
 msgid "Embed"
-msgstr ""
+msgstr "Vložit"
 
 #: src/flowparts/embed.cpp:40
 #, kde-format
@@ -2690,7 +2710,7 @@ msgstr "Kód"
 #: src/flowparts/embed.cpp:44
 #, kde-format
 msgid "// Embedded code:"
-msgstr ""
+msgstr "// Vložený kód:"
 
 #: src/flowparts/embed.cpp:54
 #, kde-format
@@ -2711,7 +2731,7 @@ msgstr ""
 #: src/flowparts/forloop.cpp:26
 #, kde-format
 msgid "For"
-msgstr ""
+msgstr "For"
 
 #: src/flowparts/forloop.cpp:32
 #, kde-format
@@ -2736,12 +2756,12 @@ msgstr "Počáteční hodnota"
 #, kde-format
 msgctxt "for x = 1 to"
 msgid "to"
-msgstr ""
+msgstr "to"
 
 #: src/flowparts/forloop.cpp:49
 #, kde-format
 msgid "End Value"
-msgstr ""
+msgstr "Konečná hodnota"
 
 #. i18n("Step"), "debug-step-instruction", Qt::CTRL|Qt::ALT|Qt::Key_Right, textDocument, SLOT(debugStep()), ac, "debug_step" );
 #: src/flowparts/forloop.cpp:54 src/textview.cpp:122
@@ -2811,7 +2831,7 @@ msgstr ""
 #: src/flowparts/testpin.cpp:26 src/flowparts/writeport.cpp:26
 #, kde-format
 msgid "I\\/O"
-msgstr ""
+msgstr "I\\/O"
 
 #: src/flowparts/readport.cpp:30 src/flowparts/readport.cpp:37
 #, kde-format
@@ -2827,7 +2847,7 @@ msgstr "Čtení"
 #, kde-format
 msgctxt "read from port to x"
 msgid "to"
-msgstr ""
+msgstr "to"
 
 #: src/flowparts/repeat.cpp:26 src/flowparts/repeat.cpp:32
 #, kde-format
@@ -2852,7 +2872,7 @@ msgstr "Hodnota"
 #: src/flowparts/repeat.cpp:63
 #, kde-format
 msgid "repeat until %1 %2 %3"
-msgstr "Opakovat do %1 %2 %3"
+msgstr "opakovat do %1 %2 %3"
 
 #: src/flowparts/setpin.cpp:28 src/flowparts/setpin.cpp:35
 #, kde-format
@@ -2949,12 +2969,12 @@ msgstr ""
 #: src/flowparts/while.cpp:26 src/flowparts/while.cpp:32
 #, kde-format
 msgid "While"
-msgstr ""
+msgstr "While"
 
 #: src/flowparts/while.cpp:63
 #, kde-format
 msgid "while %1 %2 %3"
-msgstr ""
+msgstr "while %1 %2 %3"
 
 #: src/flowparts/writeport.cpp:26 src/flowparts/writeport.cpp:32
 #, kde-format
@@ -3909,8 +3929,7 @@ msgid "Pause simulation"
 msgstr "Spustit simulaci"
 
 #: src/gui/oscilloscope.cpp:189
-#, fuzzy, kde-format
-#| msgid "Run Simulation"
+#, kde-format
 msgid "Run simulation"
 msgstr "Spustit simulaci"
 
@@ -3994,7 +4013,7 @@ msgstr ""
 #: src/gui/picprogrammerconfigwidget.ui:101
 #, kde-format
 msgid "Initialization:"
-msgstr ""
+msgstr "Inicializace:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel4)
 #: src/gui/picprogrammerconfigwidget.ui:123
@@ -4175,7 +4194,7 @@ msgstr "X"
 #: src/gui/scopescreenwidget.ui:36
 #, kde-format
 msgid "Intervals"
-msgstr ""
+msgstr "Intervaly"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: src/gui/scopescreenwidget.ui:88
@@ -4387,13 +4406,13 @@ msgstr ""
 #: src/gui/sdccoptionswidget.ui:264
 #, kde-format
 msgid "Disable peep-hole optimization."
-msgstr ""
+msgstr "Vypnout optimalizaci průzorem."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SDCC_no_peep)
 #: src/gui/sdccoptionswidget.ui:267
 #, kde-format
 msgid "Disable peep-hole optimization (--&no-peep)"
-msgstr ""
+msgstr "Vypnout optimalizaci průzorem (--&no-peep)"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_SDCC_noloopreverse)
 #: src/gui/sdccoptionswidget.ui:274
@@ -4444,12 +4463,16 @@ msgid ""
 "peephole optimizer rules defined in the source file tree '<target>/peeph."
 "def' before using this option."
 msgstr ""
+"Zadejte kód inline assembleru do optimalizátoru průzorem. To může způsobit "
+"neočekávané změny v kódu inline assembleru. Před použitím této volby si "
+"prosím prostudujte pravidla optimalizátoru průzorem, která jsou definována "
+"ve stromu zdrojových souborů '<target>/peeph.def'."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SDCC_peep_asm)
 #: src/gui/sdccoptionswidget.ui:310
 #, kde-format
 msgid "Ena&ble inline assembly peephole optimization (--peep-asm)"
-msgstr ""
+msgstr "Povo&lit optimalizaci průzorem v inline assembleru (--peep-asm)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SDCC_nojtbound)
 #: src/gui/sdccoptionswidget.ui:317
@@ -4491,7 +4514,7 @@ msgstr ""
 #: src/gui/sdccoptionswidget.ui:381
 #, kde-format
 msgid "E&xplicit enable of peepholes (--denable-peeps)"
-msgstr ""
+msgstr "Výslo&vné povolení průzorů (--denable-peeps)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SDCC_calltree)
 #: src/gui/sdccoptionswidget.ui:388
@@ -4616,7 +4639,7 @@ msgstr ""
 #: src/gui/settingsdlg.cpp:217
 #, kde-format
 msgid "<b>%1</b> found: %2<br>"
-msgstr ""
+msgstr "<b>%1</b> nalezeno: %2<br>"
 
 #: src/gui/settingsdlg.cpp:266
 #, kde-format
@@ -4692,10 +4715,9 @@ msgid "Image Export"
 msgstr ""
 
 #: src/itemdocumentdata.cpp:103 src/projectmanager.cpp:739
-#, fuzzy, kde-format
-#| msgid "Could not open port %1"
+#, kde-format
 msgid "Could not open temporary file for writing: %1"
-msgstr "Nelze otevřít port %1"
+msgstr "Nelze otevřít dočasný soubor pro zápis: %1"
 
 #: src/itemdocumentdata.cpp:117 src/projectmanager.cpp:753
 #, kde-format
@@ -4873,7 +4895,7 @@ msgstr ""
 #: src/mechanics/mechanicsdocument.cpp:28
 #, kde-format
 msgid "Mechanics"
-msgstr ""
+msgstr "Mechanika"
 
 #. i18n: ectx: ToolBar (itemEditorTB)
 #: src/ktechlab.cpp:216 src/ktechlabcircuitui.rc:34
@@ -5030,7 +5052,7 @@ msgstr ""
 #: src/ktechlab.cpp:684
 #, kde-format
 msgid "Internals"
-msgstr ""
+msgstr "Vnitřní součásti"
 
 #: src/ktechlab.cpp:685
 #, kde-format
@@ -5070,12 +5092,12 @@ msgstr ""
 #: src/ktechlab.cpp:693
 #, kde-format
 msgid "Full Wave Rectifier"
-msgstr ""
+msgstr "Plnovlnný usměrňovač"
 
 #: src/ktechlab.cpp:694
 #, kde-format
 msgid "Half Wave Rectifier"
-msgstr ""
+msgstr "Polovlnný usměrňovač"
 
 #: src/ktechlab.cpp:696
 #, kde-format
@@ -5444,7 +5466,7 @@ msgstr ""
 #: src/languages/processchain.cpp:61
 #, kde-format
 msgid "Building: %1"
-msgstr "Překládá se: %1 "
+msgstr "Sestavuje se: %1"
 
 #: src/languages/sdcc.cpp:44
 #, kde-format
