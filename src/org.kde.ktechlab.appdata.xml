@@ -39,6 +39,7 @@
   <summary xml:lang="ar">نظام تطوير متكامل للمتحكمات الدقيقة والإلكترونيات</summary>
   <summary xml:lang="ca">IDE per a microcontroladors i electrònica</summary>
   <summary xml:lang="ca-valencia">IDE per a microcontroladors i electrònica</summary>
+  <summary xml:lang="cs">IDE pro mikrokontroléry a elektroniku</summary>
   <summary xml:lang="de">Entwicklungsumgebung für Mikrocontroller und Elektronik</summary>
   <summary xml:lang="en-GB">IDE for microcontrollers and electronics</summary>
   <summary xml:lang="eo">IDE por mikroregiloj kaj elektroniko</summary>
@@ -69,6 +70,7 @@
     <p xml:lang="ar">معمل الدوائر هو نظام تطوير متكامل (IDE) للمتحكمات الدقيقة والإلكترونيات، مصمم ليكون سهل الاستخدام وغير تدخلي قدر الإمكان.</p>
     <p xml:lang="ca">El KTechlab és un IDE per a microcontroladors i electrònica dissenyat per a ser tan fàcil d'usar i discret com sigui possible.</p>
     <p xml:lang="ca-valencia">KTechlab és un IDE per a microcontroladors i electrònica dissenyat per a ser tan fàcil d'utilitzar i discret com siga possible.</p>
+    <p xml:lang="cs">KTechlab je integrované vývojové prostředí (IDE) pro mikrokontroléry a elektroniku, které je navrženo tak, aby bylo co nejjednodušší na používání a co nejméně rušivé.</p>
     <p xml:lang="en-GB">KTechlab is an IDE for microcontrollers and electronics designed to be as easy to use and nonintrusive as possible.</p>
     <p xml:lang="eo">KTechlab estas IDE por mikroregiloj kaj elektroniko desegnita por esti kiel eble plej facile uzebla kaj netrudema.</p>
     <p xml:lang="es">KTechlab es un entorno de desarrollo integrado para microcontroladores y electrónica diseñado para que sea fácil de usar y lo menos intrusivo posible.</p>
@@ -124,6 +126,7 @@
       <li xml:lang="ar">مجموعة واسعة من المكونات ذات الخصائص القابلة للتعديل</li>
       <li xml:lang="ca">Gran varietat de components amb característiques modificables</li>
       <li xml:lang="ca-valencia">Gran varietat de components amb característiques modificables</li>
+      <li xml:lang="cs">Široký výběr komponent s upravitelnými vlastnostmi</li>
       <li xml:lang="en-GB">Wide range of components with editable characteristics</li>
       <li xml:lang="eo">Vasta gamo de komponantoj kun redakteblaj trajtoj</li>
       <li xml:lang="es">Amplio abanico de componentes con características editables</li>
@@ -150,6 +153,7 @@
       <li xml:lang="ar">محرر مرئي للدوائر</li>
       <li xml:lang="ca">Editor visual per als circuits</li>
       <li xml:lang="ca-valencia">Editor visual per als circuits</li>
+      <li xml:lang="cs">Vizuální editor obvodů</li>
       <li xml:lang="de">Grafischer Editor für Schaltkreise</li>
       <li xml:lang="en-GB">Visual editor for circuits</li>
       <li xml:lang="eo">Vida redaktilo por cirkvitoj</li>
@@ -177,6 +181,7 @@
       <li xml:lang="ar">مساعدة سياقية للمكونات</li>
       <li xml:lang="ca">Ajuda contextual per als components</li>
       <li xml:lang="ca-valencia">Ajuda contextual per als components</li>
+      <li xml:lang="cs">Kontextová nápověda ke komponentám</li>
       <li xml:lang="de">Kontexthilfe für die Komponenten</li>
       <li xml:lang="en-GB">Context help for the components</li>
       <li xml:lang="eo">Kunteksta helpo por la komponantoj</li>
@@ -204,6 +209,7 @@
       <li xml:lang="ar">وضعان لتوجيه الموصلات: تلقائي ويدوي</li>
       <li xml:lang="ca">Dos modes d'encaminament per al connector: automàtic i manual</li>
       <li xml:lang="ca-valencia">Dos modes d'encaminament per al connector: automàtic i manual</li>
+      <li xml:lang="cs">Dva způsoby vedení konektorů: automatické a ruční</li>
       <li xml:lang="en-GB">Two modes of connector routing: automatic and manual</li>
       <li xml:lang="eo">Du reĝimoj de konektilo-vojigo: aŭtomata kaj mana</li>
       <li xml:lang="es">Dos modos de rutas de conectores: automático y manual</li>
@@ -229,6 +235,7 @@
       <li xml:lang="ar">عدة طرق لتعريف منطق المتحكم PIC: شيفرة التجميع (assembly code)، شيفرة Microbe (لغة البرمجة عالية المستوى الخاصة به)، شيفرة C، وشيفرة FlowCode المرئية</li>
       <li xml:lang="ca">Diverses maneres de definir el PIC lògic: codi en assemblador, codi en Microbe (llenguatge de programació propi d'alt nivell), codi en C i FlowCode visual</li>
       <li xml:lang="ca-valencia">Diverses maneres de definir el PIC lògic: codi en assemblador, codi en Microbe (llenguatge de programació propi d'alt nivell), codi en C i FlowCode visual</li>
+      <li xml:lang="cs">Existuje několik způsobů, jak definovat logiku PIC: kód v assembleru, kód v Microbe (vlastní programovací jazyk vyšší úrovně), kód v jazyce C a vizuální FlowCode</li>
       <li xml:lang="en-GB">Several ways to define the PIC logic: assembly code, Microbe (own high level programming language) code, C code, and visual FlowCode</li>
       <li xml:lang="eo">Pluraj manieroj difini la PIC-logikon: kunigkodo, Microbe (propra altnivela programlingvo) kodo, C-kodo, kaj vida FlowCode</li>
       <li xml:lang="es">Diversos modos de definir la lógica del PIC: código ensamblador, código Microbe (lenguaje de programación propio de alto nivel), código C y FlowCode visual</li>
@@ -253,6 +260,7 @@
       <li xml:lang="ar">التحويل البيني لشيفرة البرمجة بين اللغات المدعومة</li>
       <li xml:lang="ca">Interconversió del codi de programació entre els llenguatges admesos</li>
       <li xml:lang="ca-valencia">Interconversió del codi de programació entre els llenguatges admesos</li>
+      <li xml:lang="cs">Vzájemná konverze programového kódu mezi podporovanými jazyky</li>
       <li xml:lang="en-GB">Interconversion of the programming code between supported languages</li>
       <li xml:lang="eo">Interkonverto de la programa kodo inter subtenataj lingvoj</li>
       <li xml:lang="es">Conversión interna del código de programación entre los lenguajes permitidos</li>
@@ -279,6 +287,7 @@
       <li xml:lang="ar">مصَحِّح أخطاء مدمج</li>
       <li xml:lang="ca">Depurador incorporat</li>
       <li xml:lang="ca-valencia">Depurador incorporat</li>
+      <li xml:lang="cs">Integrovaný ladicí program</li>
       <li xml:lang="en-GB">Inbuilt debugger</li>
       <li xml:lang="eo">Enkonstruita erarserĉilo</li>
       <li xml:lang="es">Depurador integrado</li>
@@ -305,6 +314,7 @@
       <li xml:lang="ar">محاكاة مع راسم الذبذبات (oscilloscope) والمجسات (probes)</li>
       <li xml:lang="ca">Simulació amb oscil·loscopi i sondes</li>
       <li xml:lang="ca-valencia">Simulació amb oscil·loscopi i sondes</li>
+      <li xml:lang="cs">Simulace pomocí osciloskopu a sond</li>
       <li xml:lang="en-GB">Simulation with oscilloscope and probes</li>
       <li xml:lang="eo">Simulado per osciloskopo kaj sondiloj</li>
       <li xml:lang="es">Simulación con osciloscopio y sondas</li>
@@ -330,6 +340,7 @@
       <li xml:lang="ar">رفع شيفرة التجميع (assembly code) إلى المتحكم PIC باستخدام مبرمج عتادي</li>
       <li xml:lang="ca">Puja el codi en assemblador al PIC emprant el programador de maquinari</li>
       <li xml:lang="ca-valencia">Puja el codi en assemblador al PIC emprant el programador de maquinari</li>
+      <li xml:lang="cs">Nahrání assemblerového kódu do čipu PIC pomocí hardwarového programátoru</li>
       <li xml:lang="en-GB">Uploading the assembly code to PIC using hardware programmer</li>
       <li xml:lang="eo">Alŝutante la kunigkodon al PIC per aparatara programilo</li>
       <li xml:lang="es">Envío del código ensamblador al PIC usando el programador hardware</li>
@@ -367,6 +378,7 @@
         <p xml:lang="ar">يجب تجميع هذا الإصدار وتشغيله على الأنظمة التي لا تتوفر فيها مكتبات KDELibs4Support.</p>
         <p xml:lang="ca">Aquest llançament hauria de compilar i executar-se en sistemes on les biblioteques KDELibs4Support no estan disponibles.</p>
         <p xml:lang="ca-valencia">Este llançament hauria de compilar i executar-se en sistemes on les biblioteques KDELibs4Support no estan disponibles.</p>
+        <p xml:lang="cs">Toto vydání by mělo být možné zkompilovat a spustit na systémech, kde nejsou k dispozici knihovny KDELibs4Support.</p>
         <p xml:lang="es">Esta versión se debe compilar y ejecutar en sistemas donde las bibliotecas KDELibs4Support no están disponibles.</p>
         <p xml:lang="fr">Cette version devrait se compiler et fonctionner sur des systèmes où les bibliothèques « kdelibs4support » sont indisponibles.</p>
         <p xml:lang="he">המהדורה הזאת אמורה לעבור הידור ולרוץ על מערכות בהן ספריות KDELibs4Support אינן זמינות.</p>
