@@ -58,18 +58,6 @@ Simulator::Simulator()
     , m_stepNumber(0)
     , m_currentChain(0)
 {
-    m_gpsimProcessors = new list<GpsimProcessor *>;
-    m_componentCallbacks = new list<ComponentCallback>;
-    m_components = new list<Component *>;
-    m_ordinaryCircuits = new list<Circuit *>;
-
-    // use integer math for these, update period is double.
-    unsigned max = unsigned(LOGIC_UPDATE_RATE / LINEAR_UPDATE_RATE);
-
-    for (unsigned i = 0; i < max; i++) {
-        m_pStartStepCallback[i] = nullptr;
-    }
-
     LogicConfig lc;
 
     m_pChangedLogicStart = new LogicOut(lc, false);
@@ -78,13 +66,11 @@ Simulator::Simulator()
     m_pChangedCircuitStart = new Circuit;
     m_pChangedCircuitLast = m_pChangedCircuitStart;
 
-    m_stepTimer = new QTimer(this);
-    connect(m_stepTimer, &QTimer::timeout, this, &Simulator::step);
+    connect(&m_stepTimer, &QTimer::timeout, this, &Simulator::step);
 
-    m_printTimingStatsTimer = new QTimer(this);
-    connect(m_printTimingStatsTimer, &QTimer::timeout, this, &Simulator::printTimingStatistics);
+    connect(&m_printTimingStatsTimer, &QTimer::timeout, this, &Simulator::printTimingStatistics);
     if (qgetenv("KTECHLAB_SIM_STATS").toInt() == 1) { // note: enable this when you want to debug the performance of the simulator; maybe turn it to run-time options
-        m_printTimingStatsTimer->start(1000);
+        m_printTimingStatsTimer.start(1000);
     }
 
     slotSetSimulating(true); // start the timer
@@ -94,11 +80,6 @@ Simulator::~Simulator()
 {
     delete m_pChangedLogicStart;
     delete m_pChangedCircuitStart;
-
-    delete m_gpsimProcessors;
-    delete m_components;
-    delete m_componentCallbacks;
-    delete m_ordinaryCircuits;
 }
 
 long long Simulator::time() const
@@ -121,20 +102,12 @@ void Simulator::step()
         m_stepNumber++;
 
         // Update the non-logic parts of the simulation
-        {
-            list<Component *>::iterator components_end = m_components->end();
-
-            for (list<Component *>::iterator component = m_components->begin(); component != components_end; component++) {
-                (*component)->stepNonLogic();
-            }
+        for (Component* component: std::as_const(m_components)) {
+            component->stepNonLogic();
         }
 
-        {
-            list<Circuit *>::iterator circuits_end = m_ordinaryCircuits->end();
-
-            for (list<Circuit *>::iterator circuit = m_ordinaryCircuits->begin(); circuit != circuits_end; circuit++) {
-                (*circuit)->doNonLogic();
-            }
+        for (Circuit* circuit: std::as_const(m_ordinaryCircuits)) {
+            circuit->doNonLogic();
         }
 
         // Update the logic parts of our simulation
@@ -143,34 +116,20 @@ void Simulator::step()
         for (m_llNumber = 0; m_llNumber < LOGIC_UPDATE_PER_STEP; ++m_llNumber) {
             // here starts 1 logic update
             // Update the logic components
-            {
-                list<ComponentCallback>::iterator callbacks_end = m_componentCallbacks->end();
-
-                for (list<ComponentCallback>::iterator callback = m_componentCallbacks->begin(); callback != callbacks_end; callback++) {
-                    callback->callback();
-                }
+            for (const ComponentCallback& callback: std::as_const(m_componentCallbacks)) {
+                callback.callback();
             }
 
-            if (m_pStartStepCallback[m_llNumber]) {
-                list<ComponentCallback *>::iterator callbacks_end = m_pStartStepCallback[m_llNumber]->end();
-
-                for (list<ComponentCallback *>::iterator callback = m_pStartStepCallback[m_llNumber]->begin(); callback != callbacks_end; callback++) {
-                    (*callback)->callback();
-                    // should we delete the list entry? no
-                }
+            for (ComponentCallback* callback: std::as_const(m_pStartStepCallback[m_llNumber])) {
+                callback->callback();
+                // should we delete the list entry? no
             }
-
-            delete m_pStartStepCallback[m_llNumber];
-            m_pStartStepCallback[m_llNumber] = nullptr;
+            m_pStartStepCallback[m_llNumber].clear();
 
 #if HAVE_GPSIM
             // Update the gpsim processors
-            {
-                list<GpsimProcessor *>::iterator processors_end = m_gpsimProcessors->end();
-
-                for (list<GpsimProcessor *>::iterator processor = m_gpsimProcessors->begin(); processor != processors_end; processor++) {
-                    (*processor)->executeNext();
-                }
+            for (GpsimProcessor* processor: std::as_const(m_gpsimProcessors)) {
+                processor->executeNext();
             }
 #endif
 
@@ -211,8 +170,8 @@ void Simulator::step()
 
                     double v = changed->isHigh() ? changed->outputHighVoltage() : 0.0;
 
-                    for (PinList::iterator it = changed->pinListBegin; it != changed->pinListEnd; ++it) {
-                        if (Pin *pin = *it)
+                    for (const auto& pin: std::as_const(changed->pinList)) {
+                        if (pin)
                             pin->setVoltage(v);
                     }
 
@@ -262,9 +221,9 @@ void Simulator::slotSetSimulating(bool simulate)
         return;
 
     if (simulate) {
-        m_stepTimer->start(SIMULATOR_STEP_INTERVAL_MS);
+        m_stepTimer.start(SIMULATOR_STEP_INTERVAL_MS);
     } else {
-        m_stepTimer->stop();
+        m_stepTimer.stop();
     }
 
     m_bIsSimulating = simulate;
@@ -280,15 +239,10 @@ void Simulator::createLogicChain(LogicOut *logicOut, const LogicInList &logicInL
 
     logicOut->setUseLogicChain(true);
     logicOut->pinList = pinList;
-    logicOut->pinListBegin = logicOut->pinList.begin();
-    logicOut->pinListEnd = logicOut->pinList.end();
 
     LogicIn *last = logicOut;
 
-    const LogicInList::const_iterator end = logicInList.end();
-
-    for (LogicInList::const_iterator it = logicInList.begin(); it != end; ++it) {
-        LogicIn *next = *it;
+    for (LogicIn* next: logicInList) {
         last->setNextLogic(next);
         last->setLastState(state);
         last = next;
@@ -316,17 +270,17 @@ void Simulator::createLogicChain(LogicOut *logicOut, const LogicInList &logicInL
 
 void Simulator::attachGpsimProcessor(GpsimProcessor *cpu)
 {
-    m_gpsimProcessors->push_back(cpu);
+    m_gpsimProcessors.push_back(cpu);
 }
 
 void Simulator::detachGpsimProcessor(GpsimProcessor *cpu)
 {
-    m_gpsimProcessors->remove(cpu);
+    m_gpsimProcessors.remove(cpu);
 }
 
 void Simulator::attachComponentCallback(Component *component, VoidCallbackPtr function)
 {
-    m_componentCallbacks->push_back(ComponentCallback(component, function));
+    m_componentCallbacks.push_back(ComponentCallback(component, function));
 }
 
 void Simulator::attachComponent(Component *component)
@@ -334,12 +288,12 @@ void Simulator::attachComponent(Component *component)
     if (!component || !component->doesStepNonLogic())
         return;
 
-    m_components->push_back(component);
+    m_components.push_back(component);
 }
 
 void Simulator::detachComponent(Component *component)
 {
-    m_components->remove(component);
+    m_components.remove(component);
     detachComponentCallbacks(*component);
 }
 
@@ -353,7 +307,7 @@ bool pred1(ComponentCallback &x)
 void Simulator::detachComponentCallbacks(Component &component)
 {
     compx = &component;
-    m_componentCallbacks->remove_if(pred1);
+    m_componentCallbacks.remove_if(pred1);
 }
 
 void Simulator::attachCircuit(Circuit *circuit)
@@ -361,7 +315,7 @@ void Simulator::attachCircuit(Circuit *circuit)
     if (!circuit)
         return;
 
-    m_ordinaryCircuits->push_back(circuit);
+    m_ordinaryCircuits.push_back(circuit);
 
     //	if ( circuit->canAddChanged() ) {
     addChangedCircuit(circuit);
@@ -374,11 +328,7 @@ void Simulator::removeLogicInReferences(LogicIn *logicIn)
     if (!logicIn)
         return;
 
-    QList<LogicOut *>::iterator end = m_logicChainStarts.end();
-
-    for (QList<LogicOut *>::iterator it = m_logicChainStarts.begin(); it != end; ++it) {
-        LogicIn *logicCallback = *it;
-
+    for (LogicIn *logicCallback: std::as_const(m_logicChainStarts)) {
         while (logicCallback) {
             if (logicCallback->nextLogic() == logicIn)
                 logicCallback->setNextLogic(logicCallback->nextLogic()->nextLogic());
@@ -423,7 +373,7 @@ void Simulator::detachCircuit(Circuit *circuit)
     if (!circuit)
         return;
 
-    m_ordinaryCircuits->remove(circuit);
+    m_ordinaryCircuits.remove(circuit);
 
     // Any changes to the code below will probably also apply to Simulator::removeLogicOutReferences
 

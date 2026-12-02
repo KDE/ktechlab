@@ -17,6 +17,7 @@
 #include "logic.h"
 
 #include <QObject>
+#include <QTimer>
 
 /**
 This should be a multiple of 1000. It is the number of times a second that
@@ -35,26 +36,15 @@ const int LOGIC_UPDATE_RATE = int(1000000);
 
 const int LOGIC_UPDATE_PER_STEP = int(LOGIC_UPDATE_RATE / LINEAR_UPDATE_RATE);
 
-class QTimer;
-
 class Circuit;
-
 class CircuitDocument;
-
 class Component;
-
 class ComponentCallback;
-
 class ECNode;
-
 class GpsimProcessor;
-
 class LogicIn;
-
 class LogicOut;
-
 class Switch;
-
 class Wire;
 
 typedef QList<ECNode *> ECNodeList;
@@ -70,7 +60,7 @@ public:
         m_pFunction = function;
     }
 
-    void callback()
+    void callback() const
     {
         (m_pComponent->*m_pFunction)();
     }
@@ -226,22 +216,22 @@ private:
     bool m_bIsSimulating;
     // 	static Simulator *m_pSelf;
 
-    QTimer *m_stepTimer;
+    QTimer m_stepTimer;
 
     /// List of LogicOuts that are at the start of a LogicChain
     QList<LogicOut *> m_logicChainStarts;
-    std::list<GpsimProcessor *> *m_gpsimProcessors;
+    std::list<GpsimProcessor *> m_gpsimProcessors;
 
     // doesn't look too appropriate.
     // essentially a grab bag of every odd *component* that answers "true" to does step non-logic,
     // Which is every component that has special UI-related code that needs to be called every time the simulator steps.
     // this is not to be confused with elements which have nonLinear and Reactive components. =P
-    std::list<Component *> *m_components;
-    std::list<ComponentCallback> *m_componentCallbacks;
-    std::list<Circuit *> *m_ordinaryCircuits;
+    std::list<Component *> m_components;
+    std::list<ComponentCallback> m_componentCallbacks;
+    std::list<Circuit *> m_ordinaryCircuits;
 
     // allow a variable number of callbacks be scheduled at each possible time.
-    std::list<ComponentCallback *> *m_pStartStepCallback[LOGIC_UPDATE_PER_STEP];
+    std::list<ComponentCallback *> m_pStartStepCallback[LOGIC_UPDATE_PER_STEP];
 
     Circuit *m_pChangedCircuitStart;
     Circuit *m_pChangedCircuitLast;
@@ -249,7 +239,7 @@ private:
     LogicOut *m_pChangedLogicStart;
     LogicOut *m_pChangedLogicLast;
 
-    QTimer *m_printTimingStatsTimer;
+    QTimer m_printTimingStatsTimer;
     qint64 m_stepMaxNs;
     double m_stepRollingAvgNs;
     qint64 m_stepLastNs;
@@ -275,11 +265,7 @@ inline void Simulator::addStepCallback(int at, ComponentCallback *ccb)
     if ((at < 0) || (at >= LOGIC_UPDATE_PER_STEP)) {
         return; // note: maybe log here the error
     }
-    if (!m_pStartStepCallback[at]) {
-        m_pStartStepCallback[at] = new std::list<ComponentCallback *>;
-    }
-
-    m_pStartStepCallback[at]->push_back(ccb);
+    m_pStartStepCallback[at].push_back(ccb);
 }
 
 #endif

@@ -233,8 +233,6 @@ public:
         return m_pNextChanged[chain];
     }
     PinList pinList;
-    PinList::iterator pinListBegin;
-    PinList::iterator pinListEnd;
 
 protected:
     void configChanged();
