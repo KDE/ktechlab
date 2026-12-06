@@ -55,7 +55,8 @@ log_cmd echo "== starting build at $( date ) == "
     else
         echo "buildsystem being generated"
 
-        log_cmd cmake -DCMAKE_INSTALL_PREFIX="$SCRIPTDIR/inst-simple/" "$SCRIPTDIR"
+        log_cmd cmake -DCMAKE_INSTALL_PREFIX="$SCRIPTDIR/inst-simple/" \
+            -B "$SCRIPTDIR/build-simple/" -S "$SCRIPTDIR"
     fi
 
     log_cmd make install "$CPU_COUNT_TO_USE_MAKE_PARAM"

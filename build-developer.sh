@@ -54,7 +54,7 @@ log_cmd echo "== starting build at $( date ) == "
 
         log_cmd cmake   -DCMAKE_INSTALL_PREFIX="$SCRIPTDIR/inst-developer/" \
                         -DKTECHLAB_DEVELOPER_BUILD=true \
-            "$SCRIPTDIR"
+            -B "$SCRIPTDIR/build-developer/" -S "$SCRIPTDIR"
 
     fi
 
