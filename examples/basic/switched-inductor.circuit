@@ -1,0 +1,51 @@
+<!DOCTYPE KTechlab>
+<document type="circuit">
+ <item angle="270" flip="0" id="cell" type="ec/battery" x="196" y="132" z="0">
+  <data id="voltage" type="number" value="12"/>
+ </item>
+ <item angle="90" flip="0" id="currentprobe" type="ec/currentprobe" x="324" y="196" z="6">
+  <data id="label" type="string" value="IL"/>
+  <data id="scaling" type="string" value="Linear"/>
+  <data id="lower_abs_value" type="number" value="0.0001"/>
+  <data id="upper_abs_value" type="number" value="0.05"/>
+  <data id="color" type="color" value="#1b2d83"/>
+ </item>
+ <item angle="90" flip="0" id="inductor" type="ec/inductor" x="324" y="132" z="1">
+  <data id="method" type="string" value="euler"/>
+  <data id="Inductance" type="number" value="3"/>
+ </item>
+ <item angle="0" flip="0" id="resistor" type="ec/resistor" x="252" y="236" z="2">
+  <data id="resistance" type="number" value="200"/>
+ </item>
+ <item angle="0" flip="0" id="resistor__29" type="ec/resistor" x="404" y="236" z="4">
+  <data id="resistance" type="number" value="200"/>
+ </item>
+ <item angle="270" flip="0" id="spdt_toggle" type="ec/spdt_toggle" x="324" y="68" z="3">
+  <data id="button_text" type="string" value=""/>
+  <data id="bounce_period" type="number" value="0.005"/>
+  <data id="bounce" type="bool" value="0"/>
+  <button id="button" state="1"/>
+ </item>
+ <item angle="90" flip="0" id="voltageprobe" type="ec/voltageprobe" x="380" y="132" z="5">
+  <data id="label" type="string" value="VL"/>
+  <data id="scaling" type="string" value="Linear"/>
+  <data id="lower_abs_value" type="number" value="0.100001"/>
+  <data id="upper_abs_value" type="number" value="10"/>
+  <data id="color" type="color" value="#f9ba07"/>
+ </item>
+ <connector end-node-cid="n1" end-node-is-child="1" end-node-parent="cell" id="connector" manual-route="0" route="28,29,27,29,26,29,25,29,24,29,24,28,24,27,24,26,24,25,24,24,24,23,24,22,24,21,24,20,24,19,24,18," start-node-cid="n1" start-node-is-child="1" start-node-parent="resistor"/>
+ <connector end-node-id="node1" end-node-is-child="0" id="connector__19" manual-route="1" route="47,19,46,19,45,19,44,19,43,19,42,19,41,19,40,19,40,20," start-node-cid="p1" start-node-is-child="1" start-node-parent="voltageprobe"/>
+ <connector end-node-id="node1" end-node-is-child="0" id="connector__20" manual-route="1" route="40,19,40,20," start-node-cid="p1" start-node-is-child="1" start-node-parent="inductor"/>
+ <connector end-node-cid="n1" end-node-is-child="1" end-node-parent="currentprobe" id="connector__21" manual-route="1" route="40,20,40,21," start-node-id="node1" start-node-is-child="0"/>
+ <connector end-node-id="node1__22" end-node-is-child="0" id="connector__23" manual-route="0" route="40,27,40,28,40,29," start-node-cid="p1" start-node-is-child="1" start-node-parent="currentprobe"/>
+ <connector end-node-id="node1__22" end-node-is-child="0" id="connector__24" manual-route="0" route="47,29,46,29,45,29,44,29,43,29,42,29,41,29,40,29," start-node-cid="n1" start-node-is-child="1" start-node-parent="resistor__29"/>
+ <connector end-node-cid="p1" end-node-is-child="1" end-node-parent="resistor" id="connector__25" manual-route="0" route="40,29,39,29,38,29,37,29,36,29,35,29,34,29," start-node-id="node1__22" start-node-is-child="0"/>
+ <connector end-node-cid="p1" end-node-is-child="1" end-node-parent="resistor__29" id="connector__35" manual-route="0" route="41,5,41,4,42,4,43,4,44,4,45,4,46,4,47,4,48,4,49,4,50,4,51,4,52,4,53,4,54,4,54,5,54,6,54,7,54,8,54,9,54,10,54,11,54,12,54,13,54,14,54,15,54,16,54,17,54,18,54,19,54,20,54,21,54,22,54,23,54,24,54,25,54,26,54,27,54,28,54,29,53,29," start-node-cid="p2" start-node-is-child="1" start-node-parent="spdt_toggle"/>
+ <connector end-node-id="node1__42" end-node-is-child="0" id="connector__43" manual-route="0" route="47,13,47,12,46,12,45,12,44,12," start-node-cid="n1" start-node-is-child="1" start-node-parent="voltageprobe"/>
+ <connector end-node-id="node1__42" end-node-is-child="0" id="connector__44" manual-route="0" route="40,11,40,12,41,12,42,12," start-node-cid="n1" start-node-is-child="1" start-node-parent="spdt_toggle"/>
+ <connector end-node-cid="n1" end-node-is-child="1" end-node-parent="inductor" id="connector__45" manual-route="0" route="43,12,42,12,41,12,40,12," start-node-id="node1__42" start-node-is-child="0"/>
+ <connector end-node-cid="p1" end-node-is-child="1" end-node-parent="cell" id="connector__50" manual-route="1" route="39,5,39,4,38,4,37,4,36,4,35,4,34,4,33,4,32,4,31,4,30,4,29,4,28,4,27,4,26,4,25,4,24,4,24,5,24,6,24,7,24,8,24,9,24,10,24,11,24,12,24,13,24,14," start-node-cid="p1" start-node-is-child="1" start-node-parent="spdt_toggle"/>
+ <node id="node1" x="324" y="164"/>
+ <node id="node1__22" x="324" y="236"/>
+ <node id="node1__42" x="348" y="100"/>
+</document>

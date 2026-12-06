@@ -54,18 +54,31 @@ public:
     }
     double current() const
     {
-        return m_cnodeI[1];
+        return p_cbranch[0]->i + m_initial_current;
+    }
+    /**
+     * Set magnetic flux on the inductor. This is used to determine the initial current.
+     */
+    void setFlux(double flux)
+    {
+        m_flux = flux;
+    }
+    double flux() const
+    {
+        return m_flux;
     }
 protected:
     void updateCurrents() override;
 
 private:
     double m_inductance; // Inductance
+    double m_flux = 0.; // Magnetic flux stored in the inductor
     Method m_method;     // Method of integration
 
     double m_r = 0.; // Series resistance component
     double v_eq_old = 0.; // Series voltage component
     double m_v_old = 0.; // Voltage from previous iteration
+    double m_initial_current = 0.; // Initial current based on the flux at t=0
 };
 
 #endif

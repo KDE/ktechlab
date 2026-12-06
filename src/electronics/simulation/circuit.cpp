@@ -198,9 +198,6 @@ void Circuit::init()
     m_elementSet = new ElementSet(this, cnodeCount, branchCount);
 
     // Now, we can give the nodes their cnode ids, or tell them they are ground
-    // and restore the initial voltages of energy storage elements back into x
-    // these may be from a previous circuit before switches were toggled
-    Vector &x = m_elementSet->x();
     int i = 0;
     for (const auto& [n, pins]: eqs.asKeyValueRange()) {
         bool foundGround = false;
@@ -211,40 +208,8 @@ void Circuit::init()
         if (foundGround)
             continue;
 
-        bool foundEnergyStoragePin = false;
-
-        for (const auto& pin: std::as_const(pins)) {
+        for (const auto& pin: std::as_const(pins))
             pin->setEqId(i);
-
-            bool energyStorage = false;
-            for (const auto& e: pin->elements()) {
-                if (!e)
-                    continue;
-
-                if ((e->type() == Element::Element_Capacitance) || (e->type() == Element::Element_Inductance)) {
-                    energyStorage = true;
-                    break;
-                }
-            }
-
-            // A pin attached to an energy storage pin overrides one that doesn't.
-            // If the two pins have equal status with in this regard, we pick the
-            // one with the highest absolute voltage on it.
-
-            if (foundEnergyStoragePin && !energyStorage)
-                continue;
-
-            double v = pin->voltage();
-
-            if (energyStorage && !foundEnergyStoragePin) {
-                foundEnergyStoragePin = true;
-                x[i] = v;
-                continue;
-            }
-
-            if (std::abs(v) > std::abs(x[i]))
-                x[i] = v;
-        }
         i++;
     }
 

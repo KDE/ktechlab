@@ -32,13 +32,16 @@ void Capacitance::add_initial_dc()
     // We don't need to do anything here, as time_step() will do that for us,
     // apart from to make sure our old values are 0
     m_g = m_i_old = i_eq_old = 0.;
+
+    // Include energy stored from previous circuit
+    m_initial_voltage = m_charge / m_cap;
 }
 
 void Capacitance::updateCurrents()
 {
     if (!b_status)
         return;
-    const double i = (p_cnode[1]->v - p_cnode[0]->v) * m_g;
+    const double i = voltage() * m_g;
     m_cnodeI[0] = i - i_eq_old;
     m_cnodeI[1] = -m_cnodeI[0];
 }
@@ -48,7 +51,7 @@ void Capacitance::time_step()
     if (!b_status)
         return;
 
-    const double v = p_cnode[1]->v - p_cnode[0]->v;
+    const double v = voltage();
     double i_eq_new, g;
 
     // For a description of these equations see
@@ -80,6 +83,9 @@ void Capacitance::time_step()
         b_i(1) += tmp;
         i_eq_old = i_eq_new;
     }
+
+    m_charge = v * m_cap;
+    m_initial_voltage = 0.;
 }
 
 void Capacitance::setMethod(Method m)

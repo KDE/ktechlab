@@ -49,22 +49,36 @@ public:
     }
     double voltage() const
     {
-        return b_status ? p_cnode[0]->v - p_cnode[1]->v: 0.;
+        return p_cnode[1]->v - p_cnode[0]->v + m_initial_voltage;
     }
     double current() const
     {
         return m_cnodeI[1];
     }
+    /**
+     * Set electrical charge on the capacitor. This is used to determine the initial voltage.
+     */
+    void setCharge(const double q)
+    {
+        m_charge = q;
+    }
+    double charge() const
+    {
+        return m_charge;
+    }
+
 protected:
     void updateCurrents() override;
 
 private:
     double m_cap;    // Capacitance
+    double m_charge = 0.; // Electrical charge stored in the capacitor
     Method m_method; // Method of integration
 
     double m_g = 0.; // Conductance component of capacitor model
     double i_eq_old = 0.; // Current source component of capacitor model
     double m_i_old = 0.; // Current from previous time_step iteration
+    double m_initial_voltage = 0.; // Initial voltage based on the charge at t=0
 
 };
 

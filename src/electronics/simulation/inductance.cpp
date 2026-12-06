@@ -39,6 +39,9 @@ void Inductance::add_initial_dc()
     // The adding of r_eg and v_eq will be done for us by time_step.
     // So for now, just reset the constants used.
     m_r = m_v_old = v_eq_old = 0.0;
+
+    // Add energy stored from previous circuit
+    m_initial_current = m_flux / m_inductance;
 }
 
 void Inductance::updateCurrents()
@@ -46,7 +49,7 @@ void Inductance::updateCurrents()
     if (!b_status)
         return;
 
-    m_cnodeI[0] = -p_cbranch[0]->i;
+    m_cnodeI[0] = -current();
     m_cnodeI[1] = -m_cnodeI[0];
 }
 
@@ -55,7 +58,7 @@ void Inductance::time_step()
     if (!b_status)
         return;
 
-    double i = p_cbranch[0]->i;
+    const double i = current();
     double v_eq_new, r_eq_new;
 
     // For a description of these equations see
@@ -81,6 +84,9 @@ void Inductance::time_step()
         b_v(0) += v_eq_new - v_eq_old;
         v_eq_old = v_eq_new;
     }
+
+    m_flux = m_inductance * i;
+    m_initial_current = 0;
 
 }
 
