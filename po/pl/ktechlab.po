@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktechlab\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:29+0000\n"
+"POT-Creation-Date: 2026-12-07 01:11+0000\n"
 "PO-Revision-Date: 2026-07-18 17:07+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -1018,13 +1018,13 @@ msgstr "Nie można otworzyć pliku tekstowego \"%1\""
 msgid "Save Location"
 msgstr "Miejsce zapisu"
 
-#: src/document.cpp:113 src/itemdocument.cpp:837
+#: src/document.cpp:113 src/itemdocument.cpp:838
 #, kde-format
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
 msgstr "Plik o nazwie \"%1\" już istnieje. Czy na pewno chcesz go zastąpić?"
 
-#: src/document.cpp:114 src/itemdocument.cpp:840
+#: src/document.cpp:114 src/itemdocument.cpp:841
 #, kde-format
 msgid "Overwrite File?"
 msgstr "Czy zastąpić plik?"
@@ -3467,8 +3467,8 @@ msgstr "Inne opcje:"
 msgid "Link with shared libraries (&use this with new SDCC)"
 msgstr "Dowiąż do bibliotek współdzielonych (&zaznacz to dla nowego SDCC)"
 
-#: src/gui/imageexportdlg.cpp:32 src/itemdocument.cpp:862
-#: src/itemdocument.cpp:868
+#: src/gui/imageexportdlg.cpp:32 src/itemdocument.cpp:863
+#: src/itemdocument.cpp:869
 #, kde-format
 msgid "Export As Image"
 msgstr "Wyeksportuj jako obraz"
@@ -4817,27 +4817,27 @@ msgstr "<b>Ręczne</b> tworzenie połączeń jest włączone."
 msgid "<b>Automatic</b> connection routing enabled."
 msgstr "<b>Samoczynne</b> tworzenie połączeń jest włączone."
 
-#: src/itemdocument.cpp:93
+#: src/itemdocument.cpp:94
 #, kde-format
 msgid "Alignment"
 msgstr "Wyrównanie"
 
-#: src/itemdocument.cpp:862
+#: src/itemdocument.cpp:863
 #, kde-format
 msgid "SVG export is sub-functional"
 msgstr "Eksport SVG jest prawie funkcjonalny"
 
-#: src/itemdocument.cpp:868
+#: src/itemdocument.cpp:869
 #, kde-format
 msgid "There is nothing to crop"
 msgstr "Nie ma niczego do przycięcia"
 
-#: src/itemdocument.cpp:937
+#: src/itemdocument.cpp:938
 #, kde-format
 msgid "Export failed"
 msgstr "Niepowodzenie eksportu"
 
-#: src/itemdocument.cpp:937
+#: src/itemdocument.cpp:938
 #, kde-format
 msgid "Image Export"
 msgstr "Eksport obrazu"

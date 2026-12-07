@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktechlab\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:29+0000\n"
+"POT-Creation-Date: 2026-12-07 01:11+0000\n"
 "PO-Revision-Date: 2026-11-25 13:59+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -1023,13 +1023,13 @@ msgstr "ვერ გავხსენი ტექსტური ფაილ
 msgid "Save Location"
 msgstr "მდებარეობის შენახვა"
 
-#: src/document.cpp:113 src/itemdocument.cpp:837
+#: src/document.cpp:113 src/itemdocument.cpp:838
 #, kde-format
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
 msgstr "ფაილი \"%1\" სახელით უკვე არსებობს. შევცვალო?"
 
-#: src/document.cpp:114 src/itemdocument.cpp:840
+#: src/document.cpp:114 src/itemdocument.cpp:841
 #, kde-format
 msgid "Overwrite File?"
 msgstr "ჩავანაცვლო ფაილი?"
@@ -3460,8 +3460,8 @@ msgid "Link with shared libraries (&use this with new SDCC)"
 msgstr ""
 "დაკავშირება გაზიარებულ ბიბლიოთეკებთან (გამოიყენეთ ეს &ახალი SDCC-სთვის)"
 
-#: src/gui/imageexportdlg.cpp:32 src/itemdocument.cpp:862
-#: src/itemdocument.cpp:868
+#: src/gui/imageexportdlg.cpp:32 src/itemdocument.cpp:863
+#: src/itemdocument.cpp:869
 #, kde-format
 msgid "Export As Image"
 msgstr "გამოსახულების სახით გატანა"
@@ -4808,27 +4808,27 @@ msgstr "<b>ხელით</b> დაკავშირების რაუტ
 msgid "<b>Automatic</b> connection routing enabled."
 msgstr "<b>ავტომატური</b> დაკავშირების რაუტინგი ჩართულია."
 
-#: src/itemdocument.cpp:93
+#: src/itemdocument.cpp:94
 #, kde-format
 msgid "Alignment"
 msgstr "სწორება"
 
-#: src/itemdocument.cpp:862
+#: src/itemdocument.cpp:863
 #, kde-format
 msgid "SVG export is sub-functional"
 msgstr "SVG-ში გატანის ფუნქციონალი სრული არაა"
 
-#: src/itemdocument.cpp:868
+#: src/itemdocument.cpp:869
 #, kde-format
 msgid "There is nothing to crop"
 msgstr "ამოსაჭრელი არაფერია"
 
-#: src/itemdocument.cpp:937
+#: src/itemdocument.cpp:938
 #, kde-format
 msgid "Export failed"
 msgstr "გატანის შეცდომა"
 
-#: src/itemdocument.cpp:937
+#: src/itemdocument.cpp:938
 #, kde-format
 msgid "Image Export"
 msgstr "გამოსახულების გატანა"

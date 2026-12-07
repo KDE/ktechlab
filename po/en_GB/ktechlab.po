@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktechlab\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:29+0000\n"
+"POT-Creation-Date: 2026-12-07 01:11+0000\n"
 "PO-Revision-Date: 2024-08-24 12:19+0100\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -1005,14 +1005,14 @@ msgstr "Could not open text file \"%1\""
 msgid "Save Location"
 msgstr "Save Location"
 
-#: src/document.cpp:113 src/itemdocument.cpp:837
+#: src/document.cpp:113 src/itemdocument.cpp:838
 #, kde-format
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
 msgstr ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
 
-#: src/document.cpp:114 src/itemdocument.cpp:840
+#: src/document.cpp:114 src/itemdocument.cpp:841
 #, kde-format
 msgid "Overwrite File?"
 msgstr "Overwrite File?"
@@ -3452,8 +3452,8 @@ msgstr "Other options:"
 msgid "Link with shared libraries (&use this with new SDCC)"
 msgstr "Link with shared libraries (&use this with new SDCC)"
 
-#: src/gui/imageexportdlg.cpp:32 src/itemdocument.cpp:862
-#: src/itemdocument.cpp:868
+#: src/gui/imageexportdlg.cpp:32 src/itemdocument.cpp:863
+#: src/itemdocument.cpp:869
 #, kde-format
 msgid "Export As Image"
 msgstr "Export As Image"
@@ -4787,27 +4787,27 @@ msgstr "<b>Manual</b> connection routing enabled."
 msgid "<b>Automatic</b> connection routing enabled."
 msgstr "<b>Automatic</b> connection routing enabled."
 
-#: src/itemdocument.cpp:93
+#: src/itemdocument.cpp:94
 #, kde-format
 msgid "Alignment"
 msgstr "Alignment"
 
-#: src/itemdocument.cpp:862
+#: src/itemdocument.cpp:863
 #, kde-format
 msgid "SVG export is sub-functional"
 msgstr "SVG export is sub-functional"
 
-#: src/itemdocument.cpp:868
+#: src/itemdocument.cpp:869
 #, kde-format
 msgid "There is nothing to crop"
 msgstr "There is nothing to crop"
 
-#: src/itemdocument.cpp:937
+#: src/itemdocument.cpp:938
 #, kde-format
 msgid "Export failed"
 msgstr "Export failed"
 
-#: src/itemdocument.cpp:937
+#: src/itemdocument.cpp:938
 #, kde-format
 msgid "Image Export"
 msgstr "Image Export"

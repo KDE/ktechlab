@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktechlab\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:29+0000\n"
+"POT-Creation-Date: 2026-12-07 01:11+0000\n"
 "PO-Revision-Date: 2023-07-03 00:56+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -1048,7 +1048,7 @@ msgstr "Não foi possível aceder ao ficheiro de texto \"%1\""
 msgid "Save Location"
 msgstr "Localização da Gravação"
 
-#: src/document.cpp:113 src/itemdocument.cpp:837
+#: src/document.cpp:113 src/itemdocument.cpp:838
 #, kde-format
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
@@ -1056,7 +1056,7 @@ msgstr ""
 "Já existe um ficheiro com o nome \"%1\". Tem a certeza que o deseja "
 "substituir?"
 
-#: src/document.cpp:114 src/itemdocument.cpp:840
+#: src/document.cpp:114 src/itemdocument.cpp:841
 #, kde-format
 msgid "Overwrite File?"
 msgstr "Sobrepor o Ficheiro?"
@@ -3501,8 +3501,8 @@ msgstr "Outras opções:"
 msgid "Link with shared libraries (&use this with new SDCC)"
 msgstr "Ligar com as bibliotecas dinâmicas (&use isto com o novo SDCC)"
 
-#: src/gui/imageexportdlg.cpp:32 src/itemdocument.cpp:862
-#: src/itemdocument.cpp:868
+#: src/gui/imageexportdlg.cpp:32 src/itemdocument.cpp:863
+#: src/itemdocument.cpp:869
 #, kde-format
 msgid "Export As Image"
 msgstr "Exportar como Imagem"
@@ -4867,27 +4867,27 @@ msgstr "Foi activado o encaminhamento de ligações <b>manual</b>."
 msgid "<b>Automatic</b> connection routing enabled."
 msgstr "Foi activado o encaminhamento de ligações <b>automático</b>."
 
-#: src/itemdocument.cpp:93
+#: src/itemdocument.cpp:94
 #, kde-format
 msgid "Alignment"
 msgstr "Alinhamento"
 
-#: src/itemdocument.cpp:862
+#: src/itemdocument.cpp:863
 #, kde-format
 msgid "SVG export is sub-functional"
 msgstr "A exportação para SVG não está totalmente funcional"
 
-#: src/itemdocument.cpp:868
+#: src/itemdocument.cpp:869
 #, kde-format
 msgid "There is nothing to crop"
 msgstr "Não há nada a recortar"
 
-#: src/itemdocument.cpp:937
+#: src/itemdocument.cpp:938
 #, kde-format
 msgid "Export failed"
 msgstr "A exportação foi mal-sucedida"
 
-#: src/itemdocument.cpp:937
+#: src/itemdocument.cpp:938
 #, kde-format
 msgid "Image Export"
 msgstr "Exportação da Imagem"
