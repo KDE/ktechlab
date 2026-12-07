@@ -149,6 +149,15 @@ public:
         return false;
     }
     virtual void stepNonLogic() {};
+
+    virtual bool doesPostStep() const
+    {
+        return false;
+    }
+    /**
+     * Invoked after doNonLogic if doesPostStep returns true
+     */
+    virtual void postStep() {};
     /**
      * Returns the translation matrix used for painting et al
      * @param angleDegrees The orientation to use

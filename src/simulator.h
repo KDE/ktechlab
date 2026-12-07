@@ -227,6 +227,7 @@ private:
     // Which is every component that has special UI-related code that needs to be called every time the simulator steps.
     // this is not to be confused with elements which have nonLinear and Reactive components. =P
     std::list<Component *> m_components;
+    std::list<Component *> m_componentsPostStep;
     std::list<ComponentCallback> m_componentCallbacks;
     std::list<Circuit *> m_ordinaryCircuits;
 

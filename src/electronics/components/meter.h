@@ -24,8 +24,8 @@ public:
     Meter(ICNDocument *icnDocument, bool newItem, const char *id);
     ~Meter() override;
 
-    void stepNonLogic() override;
-    bool doesStepNonLogic() const override
+    void postStep() override;
+    bool doesPostStep() const override
     {
         return true;
     }

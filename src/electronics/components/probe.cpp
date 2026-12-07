@@ -159,7 +159,7 @@ VoltageProbe::~VoltageProbe()
 {
 }
 
-void VoltageProbe::stepNonLogic()
+void VoltageProbe::postStep()
 {
     m_pFloatingProbeData->addDataPoint(m_pPin1->voltage() - m_pPin2->voltage());
 }
@@ -191,7 +191,7 @@ CurrentProbe::~CurrentProbe()
 {
 }
 
-void CurrentProbe::stepNonLogic()
+void CurrentProbe::postStep()
 {
     m_pFloatingProbeData->addDataPoint(-m_voltageSource->cbranchCurrent(0));
 }

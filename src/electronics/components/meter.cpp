@@ -64,7 +64,7 @@ void Meter::dataChanged()
     setChanged();
 }
 
-void Meter::stepNonLogic()
+void Meter::postStep()
 {
     m_value = meterValue();
     if (m_value != m_old_value && !m_refreshTimer.isActive()) {

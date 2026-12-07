@@ -48,7 +48,7 @@ public:
     FloatingProbe(ICNDocument *icnDocument, bool newItem, const char *id=nullptr, const QString& unit=QStringLiteral(""));
     ~FloatingProbe() override;
 
-    bool doesStepNonLogic() const override
+    bool doesPostStep() const override
     {
         return true;
     }
@@ -73,7 +73,7 @@ public:
     static Item *construct(ItemDocument *itemDocument, bool newItem, const char *id);
     static LibraryItem *libraryItem();
 
-    void stepNonLogic() override;
+    void postStep() override;
 
 protected:
     Pin *m_pPin1;
@@ -93,7 +93,7 @@ public:
     static Item *construct(ItemDocument *itemDocument, bool newItem, const char *id);
     static LibraryItem *libraryItem();
 
-    void stepNonLogic() override;
+    void postStep() override;
 
 protected:
     VoltageSource *m_voltageSource;
