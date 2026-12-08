@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: ktechlab\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:11+0000\n"
-"PO-Revision-Date: 2026-11-22 19:51+0300\n"
+"PO-Revision-Date: 2026-12-07 17:52+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -237,12 +237,12 @@ msgstr "Yarıda kesme hâlihazırda tanımlanmış"
 #: microbe/microbe.cpp:310
 #, kde-format
 msgid "Variable '%1' is read only"
-msgstr "“%1” değişkeni saltokunur"
+msgstr "“%1” değişkeni salt okunur"
 
 #: microbe/microbe.cpp:313
 #, kde-format
 msgid "Variable '%1' is write only"
-msgstr "“%1” değişkeni saltyazılır"
+msgstr "“%1” değişkeni salt yazılır"
 
 #: microbe/microbe.cpp:316
 #, kde-format
