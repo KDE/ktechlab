@@ -23,12 +23,14 @@
 #include "../src/ktechlab.h"
 #include "config.h"
 #include "docmanager.h"
+#include "simulator.h"
 #include "electronics/circuitdocument.h"
 
 #include <KAboutData>
 #include <KLocalizedString>
 
 #include <QDebug>
+#include <QDirListing>
 #include <QTest>
 #include <QTemporaryFile>
 #include <QApplication>
@@ -98,6 +100,50 @@ private Q_SLOTS:
 
         DocManager::self()->closeAll();
         QCOMPARE( DocManager::self()->m_documentList.size(), 0);
+    }
+
+    void testCircuitExamples() {
+        DocManager::self()->closeAll();
+        QFETCH(QString, filename);
+        Document *doc = DocManager::self()->openURL(QUrl::fromLocalFile(filename), nullptr);
+        QVERIFY( doc != nullptr );
+        QCOMPARE( doc->type(), Document::dt_circuit );
+        CircuitDocument *circDoc = static_cast<CircuitDocument*>( doc );
+        circDoc->requestAssignCircuits();
+        QTest::qWait(1);
+        Simulator::self()->step();
+        circDoc->calculateConnectorCurrents();
+        // TODO: Add an API or something to actually check them..
+        DocManager::self()->closeAll();
+        QCOMPARE( DocManager::self()->m_documentList.size(), 0);
+    }
+
+    void testCircuitExamples_data() {
+        QTest::addColumn<QString>("filename");
+        using F = QDirListing::IteratorFlag;
+        QDirListing dirList(SRC_EXAMPLES_DIR, QStringList{"*.circuit"}, F::FilesOnly | F::Recursive);
+        for (const auto &dirEntry : dirList) {
+            QTest::newRow(dirEntry.fileName().toStdString().c_str()) << dirEntry.filePath();
+        }
+    };
+
+    void testCircuitOpenAndClose() {
+        DocManager::self()->closeAll();
+        Simulator::self()->slotSetSimulating(true);
+        QString example1(SRC_EXAMPLES_DIR "basic/switched-capacitor.circuit");
+        QString example2(SRC_EXAMPLES_DIR "basic/switched-inductor.circuit");
+        CircuitDocument* circDoc = qobject_cast<CircuitDocument*>(DocManager::self()->openURL(QUrl::fromLocalFile(example1), nullptr));
+        QVERIFY(circDoc);
+        circDoc->requestAssignCircuits();
+        QTest::qWait(100);
+        DocManager::self()->closeAll();
+        QCOMPARE( DocManager::self()->m_documentList.size(), 0);
+        circDoc = qobject_cast<CircuitDocument*>(DocManager::self()->openURL(QUrl::fromLocalFile(example2), nullptr));
+        QVERIFY(circDoc);
+        QTest::qWait(100);;
+        DocManager::self()->closeAll();
+        QCOMPARE( DocManager::self()->m_documentList.size(), 0);
+        Simulator::self()->slotSetSimulating(false);
     }
 };
 
