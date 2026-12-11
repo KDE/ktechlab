@@ -488,10 +488,6 @@ void CircuitDocument::assignCircuits()
         m_switchList += component->switchList();
     }
 
-    circuitListEnd = m_circuitList.end();
-    for (CircuitList::iterator it = m_circuitList.begin(); it != circuitListEnd; ++it)
-        (*it)->createMatrixMap();
-
     for (ItemMap::const_iterator it = m_itemList.begin(); it != cilEnd; ++it) {
         Component *component = dynamic_cast<Component *>(*it);
 

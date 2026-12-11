@@ -43,13 +43,12 @@ ElementSet::ElementSet(Circuit *circuit, const uint n, const uint m)
 
 ElementSet::~ElementSet()
 {
-    const ElementList::iterator end = m_elementList.end();
-    for (ElementList::iterator it = m_elementList.begin(); it != end; ++it) {
+    for (Element* e: std::as_const(m_elementList)) {
         // Note: By calling setElementSet(nullptr), we might have deleted it (the Element will commit
         // suicide when both the ElementSet and Component to which it belongs have deleted
         // themselves). So be very careful it you plan to do anything with the (*it) pointer
-        if (*it)
-            (*it)->elementSetDeleted();
+        if (e)
+            e->elementSetDeleted();
     }
 }
 
@@ -67,6 +66,9 @@ void ElementSet::addElement(Element *e)
     if (e->isNonLinear()) {
         m_cnonLinearList.append(static_cast<NonLinear *>(e));
     }
+    if (e->isLogic()) {
+        m_logicIn.append(static_cast<LogicIn*>(e));
+    }
 }
 
 void ElementSet::removeElement(Element *e)
@@ -75,29 +77,8 @@ void ElementSet::removeElement(Element *e)
     if (e->isNonLinear()) {
         m_cnonLinearList.removeAll(static_cast<NonLinear *>(e));
     }
-    if (LogicIn* it = dynamic_cast<LogicIn *>(e)) {
-        m_logicIn.removeAll(it);
-    }
-}
-
-void ElementSet::createMatrixMap()
-{
-    // mapping nolonger done, overly ambitious optimization...
-
-    // And do our logic as well...
-
-    uint m_clogic = 0;
-    ElementList::iterator end = m_elementList.end();
-    for (ElementList::iterator it = m_elementList.begin(); it != end; ++it) {
-        if (dynamic_cast<LogicIn *>(*it))
-            m_clogic++;
-    }
-
-    m_logicIn.resize(m_clogic);
-    int i = 0;
-    for (ElementList::iterator it = m_elementList.begin(); it != end; ++it) {
-        if (LogicIn *in = dynamic_cast<LogicIn *>(*it))
-            m_logicIn[i++] = in;
+    if (e->isLogic()) {
+        m_logicIn.removeAll(static_cast<LogicIn*>(e));
     }
 }
 

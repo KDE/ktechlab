@@ -151,6 +151,13 @@ public:
         return false;
     }
     /**
+     * Returns true for Logic elements that need to check for state changes
+     */
+    virtual bool isLogic() const
+    {
+        return false;
+    }
+    /**
      * Returns the type of element
      */
     virtual Type type() const = 0;

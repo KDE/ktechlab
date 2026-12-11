@@ -272,8 +272,6 @@ private Q_SLOTS:
         v1.setCBranches(0);
         r1.setCNodes(0, -1);
 
-        eset.createMatrixMap();
-
         v1.add_initial_dc();
         r1.add_initial_dc();
 
@@ -304,8 +302,6 @@ private Q_SLOTS:
         v1.setCBranches(0);
         r1.setCNodes(0, 1);
         r2.setCNodes(1, -1);
-
-        eset.createMatrixMap();
 
         v1.add_initial_dc();
         r1.add_initial_dc();
@@ -351,8 +347,6 @@ private Q_SLOTS:
         v1.setCBranches(0);
         r1.setCNodes(0, 1);
         c1.setCNodes(1, -1);
-
-        eset.createMatrixMap();
 
         v1.add_initial_dc();
         r1.add_initial_dc();
@@ -435,8 +429,6 @@ private Q_SLOTS:
         l1.setCNodes(1, -1);
         l1.setCBranches(1);
 
-        eset.createMatrixMap();
-
         v1.add_initial_dc();
         r1.add_initial_dc();
         l1.add_initial_dc();
@@ -512,8 +504,6 @@ private Q_SLOTS:
         d1.setCNodes(0, 1);
         r1.setCNodes(1, -1);
 
-        eset.createMatrixMap();
-
         v1.add_initial_dc();
         r1.add_initial_dc();
         d1.add_initial_dc();
@@ -560,8 +550,6 @@ private Q_SLOTS:
         d1.setCNodes(0, 1);
         r1.setCNodes(1, -1);
 
-        eset.createMatrixMap();
-
         v1.add_initial_dc();
         r1.add_initial_dc();
         d1.add_initial_dc();
@@ -596,8 +584,6 @@ private Q_SLOTS:
         v1.setCBranches(0);
         d1.setCNodes(0, 1);
         r1.setCNodes(1, -1);
-
-        eset.createMatrixMap();
 
         v1.add_initial_dc();
         r1.add_initial_dc();
@@ -663,7 +649,6 @@ private Q_SLOTS:
 
         // Component::initElements(0)
         QVERIFY(circuit.assignEquationIds());
-        circuit.createMatrixMap();
         // Component::initElements(1)
         circuit.addInitialDc();
 
@@ -713,7 +698,6 @@ private Q_SLOTS:
         QCOMPARE(circuit.wireList().size(), 3);
 
         QVERIFY(circuit.assignEquationIds());
-        circuit.createMatrixMap();
         circuit.addInitialDc();
 
         circuit.doNonLogic();
@@ -767,7 +751,6 @@ private Q_SLOTS:
         QCOMPARE(circuit.wireList().size(), 6);
 
         QVERIFY(circuit.assignEquationIds());
-        circuit.createMatrixMap();
         circuit.addInitialDc();
         circuit.doNonLogic();
         circuit.displayEquations();
@@ -825,7 +808,6 @@ private Q_SLOTS:
         QCOMPARE(circuit.wireList().size(), 4);
 
         QVERIFY(circuit.assignEquationIds());
-        circuit.createMatrixMap();
         circuit.addInitialDc();
         // eqns 39
         const double Vs = vs.voltage();
@@ -907,7 +889,6 @@ private Q_SLOTS:
         circuit.identifyGround(circuit.pinList());
         circuit.init();
         QVERIFY(circuit.assignEquationIds());
-        circuit.createMatrixMap();
         circuit.initCache();
         circuit.addInitialDc();
         circuit.doNonLogic();
@@ -1156,7 +1137,6 @@ private Q_SLOTS:
         QCOMPARE(circuit.elementSet()->cnodeCount(), 2);
 
         QVERIFY(circuit.assignEquationIds());
-        circuit.createMatrixMap();
         circuit.addInitialDc();
         circuit.doNonLogic();
 

@@ -65,6 +65,10 @@ public:
     {
         return Element_LogicIn;
     }
+    bool isLogic() const override
+    {
+        return true;
+    }
     void setElementSet(ElementSet *c) override;
 
     /**

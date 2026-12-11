@@ -345,11 +345,6 @@ void Circuit::cacheAndUpdate()
     //	*node->data = *m_elementSet->x();
 }
 
-void Circuit::createMatrixMap()
-{
-    m_elementSet->createMatrixMap();
-}
-
 bool Circuit::recursivePinAdd(Pin *node, PinList *unassignedNodes, PinList *associated, PinList *nodes)
 {
     if (!unassignedNodes->contains(node))

@@ -157,7 +157,6 @@ public:
         return m_cbranches.size();
     }
 
-    void createMatrixMap();
     /**
      * Displays the matrix equations Ax=b and J(dx)=-r
      */
