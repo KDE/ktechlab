@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktechlab\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:11+0000\n"
+"POT-Creation-Date: 2026-12-13 01:18+0000\n"
 "PO-Revision-Date: 2023-07-03 00:56+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -1234,12 +1234,12 @@ msgstr "Todos os Ficheiros"
 msgid "Circuit"
 msgstr "Circuito"
 
-#: src/electronics/circuitdocument.cpp:701
+#: src/electronics/circuitdocument.cpp:697
 #, kde-format
 msgid "No components were found in the selection."
 msgstr "Não foram encontrados componentes na selecção."
 
-#: src/electronics/circuitdocument.cpp:708
+#: src/electronics/circuitdocument.cpp:704
 #, kde-format
 msgid "No External Connection components were found in the selection."
 msgstr "Não foram encontrados componentes de Ligação Externa na selecção."

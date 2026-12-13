@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktechlab\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:11+0000\n"
+"POT-Creation-Date: 2026-12-13 01:18+0000\n"
 "PO-Revision-Date: 2025-01-03 21:16+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-doc@kde.org>\n"
@@ -1180,12 +1180,12 @@ msgstr "Ĉiuj dosieroj"
 msgid "Circuit"
 msgstr "Cirkvito"
 
-#: src/electronics/circuitdocument.cpp:701
+#: src/electronics/circuitdocument.cpp:697
 #, kde-format
 msgid "No components were found in the selection."
 msgstr "Neniuj komponantoj estis trovitaj en la elekto."
 
-#: src/electronics/circuitdocument.cpp:708
+#: src/electronics/circuitdocument.cpp:704
 #, kde-format
 msgid "No External Connection components were found in the selection."
 msgstr "Neniuj komponantoj de Eksteraj Konekto estis trovitaj en la elekto."

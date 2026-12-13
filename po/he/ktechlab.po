@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktechlab\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:11+0000\n"
+"POT-Creation-Date: 2026-12-13 01:18+0000\n"
 "PO-Revision-Date: 2026-11-26 08:25+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -1192,12 +1192,12 @@ msgstr "כל הקבצים"
 msgid "Circuit"
 msgstr "מעגל"
 
-#: src/electronics/circuitdocument.cpp:701
+#: src/electronics/circuitdocument.cpp:697
 #, kde-format
 msgid "No components were found in the selection."
 msgstr "לא נמצאו רכיבים בבחירה."
 
-#: src/electronics/circuitdocument.cpp:708
+#: src/electronics/circuitdocument.cpp:704
 #, kde-format
 msgid "No External Connection components were found in the selection."
 msgstr "לא נמצאו רכיבי חיבור חיצוניים בבחירה."

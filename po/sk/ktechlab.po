@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:11+0000\n"
+"POT-Creation-Date: 2026-12-13 01:18+0000\n"
 "PO-Revision-Date: 2026-04-13 12:00+0200\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -803,7 +803,7 @@ msgstr "Check this if SDCC uses shared libs for compiling (newer SDCC does so)"
 #, kde-format
 msgctxt "@title:window"
 msgid "KTechLab: Internal Error"
-msgstr ""
+msgstr "KTechLab: interná chyba"
 
 #: src/core/main.cpp:31
 #, kde-format
@@ -1189,12 +1189,12 @@ msgstr "Všetky súbory"
 msgid "Circuit"
 msgstr "Obvod"
 
-#: src/electronics/circuitdocument.cpp:701
+#: src/electronics/circuitdocument.cpp:697
 #, kde-format
 msgid "No components were found in the selection."
 msgstr "Vo výbere neboli nájdené žiadne súčiastky."
 
-#: src/electronics/circuitdocument.cpp:708
+#: src/electronics/circuitdocument.cpp:704
 #, kde-format
 msgid "No External Connection components were found in the selection."
 msgstr "Vo výbere neboli nájdené externé prepojenia."
