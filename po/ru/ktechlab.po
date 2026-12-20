@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: ktechlab\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-13 01:18+0000\n"
-"PO-Revision-Date: 2026-11-27 07:57+0200\n"
+"PO-Revision-Date: 2026-12-19 09:00+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -367,7 +367,7 @@ msgstr ""
 "указателя мыши, а затем нажмите клавишу «Delete».<br><br>Чтобы изменить "
 "основные свойства компонента, выделите его на схеме (убедившись, что кроме "
 "этого компонента больше ничего не выделено) и измените его через панель "
-"инструментов. Изменение других свойств компонента возмодно с помощью панели "
+"инструментов. Изменение других свойств компонента возможно с помощью панели "
 "редактирования в правой части окна.<br><br>Чтобы создать подсхемы, "
 "подключите компоненты к внешнему соединению, выбрав нужные компоненты и "
 "нажав кнопку «Создать подсхему» в контекстном меню, вызываемом правой "
@@ -820,7 +820,7 @@ msgstr ""
 msgid "Check this if SDCC uses shared libs for compiling (newer SDCC does so)"
 msgstr ""
 "Установите этот флажок, если SDCC использует библиотеки совместного "
-"использования для компиляции (это свойствено более новым версиям SDCC)"
+"использования для компиляции (это свойственно более новым версиям SDCC)"
 
 #: src/core/ktlassert.cpp:80
 #, kde-format
@@ -2001,7 +2001,7 @@ msgstr "Светодиод"
 #: src/electronics/components/ledbargraphdisplay.cpp:92
 #, kde-format
 msgid "Bar Graph Display"
-msgstr "Гистограммый индикатор"
+msgstr "Гистограммный индикатор"
 
 #: src/electronics/components/ledbargraphdisplay.cpp:102
 #: src/electronics/components/matrixdisplay.cpp:55
@@ -2658,7 +2658,7 @@ msgstr ""
 "перетаскивать элементы в такой контейнер и из такого контейнера. Контейнер, "
 "который станет родительским для перетаскиваемой части, будет выделенным."
 "<br><br>Обратите внимание, что нельзя создавать соединения между частями "
-"диаграммы, принадлежащими различным контейнераи или находящимися на разных "
+"диаграммы, принадлежащими различным контейнерам или находящимися на разных "
 "уровнях."
 
 #: src/flowparts/callsub.cpp:26 src/flowparts/embed.cpp:26
@@ -3370,7 +3370,7 @@ msgid ""
 "GPASM supports inhx8m, inhx8s, inhx16, and inhx32 hex file formats. This "
 "option controls which hex file format is used."
 msgstr ""
-"GPASM поддерживает следущие форматы шестнадцатеричных файлов: inhx8m, "
+"GPASM поддерживает следующие форматы шестнадцатеричных файлов: inhx8m, "
 "inhx8s, inhx16, and inhx32. Эта опция позволяет указать, какой формат "
 "следует использовать."
 
@@ -4339,7 +4339,7 @@ msgid ""
 "Follow the C89 standard and disable SDCC features that conflict with the "
 "standard."
 msgstr ""
-"Следовать стандару C89 и отключить функции SDCC, которые конфликтуют со "
+"Следовать стандарту C89 и отключить функции SDCC, которые конфликтуют со "
 "стандартом."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SDCC_std_c89)
@@ -4418,7 +4418,7 @@ msgid ""
 "Integer (16 bit) and long (32 bit) libraries have been compiled as "
 "reentrant. Note by default these libraries are compiled as non-reentrant."
 msgstr ""
-"Целочисленные (16 бит) и длинные (32 бита) бвблиотеки были собраны для "
+"Целочисленные (16 бит) и длинные (32 бита) библиотеки были собраны для "
 "повторного использования. По умолчанию эти библиотеки компилируются как не "
 "подходящие для повторного использования."
 
