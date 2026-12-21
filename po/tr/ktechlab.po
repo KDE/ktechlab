@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: ktechlab\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-13 01:18+0000\n"
-"PO-Revision-Date: 2026-12-07 17:43+0300\n"
+"PO-Revision-Date: 2026-12-20 13:29+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1485,7 +1485,7 @@ msgstr "Evirgeç"
 #: src/electronics/components/discretelogic.cpp:101
 #, kde-format
 msgid "Buffer"
-msgstr "Arabellek"
+msgstr "Ara bellek"
 
 #: src/electronics/components/discretelogic.cpp:147
 #: src/electronics/components/discretelogic.cpp:153
@@ -3287,7 +3287,7 @@ msgstr "Elektronik bileşenlerde gerilim çubuklarını göster"
 #: src/gui/generaloptionswidget.ui:284
 #, kde-format
 msgid "Scope probe buffer size (in KB)"
-msgstr "Kapsam sondası arabellek boyutu (KB türünden)"
+msgstr "Kapsam sondası ara bellek boyutu (KB türünden)"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: src/gui/gpasmsettingswidget.ui:32
